@@ -12,7 +12,13 @@ The `<app_name>` is case-insensitive.
 
 The `<properties_file>` can be specified by either an absolute or a relative path.
 
-Example: `./pyramid app1 config/app1.properties`
+Example: 
+
+`./pyramid welcome config/welcome.properties`
+
+or
+
+`./pyramid app1 config/app1.properties`
 ## **Building from Source**
 Pyramid uses [Maven](https://maven.apache.org/) for its build system.
 
