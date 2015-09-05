@@ -1,5 +1,6 @@
 ## **Requirements**
 ## **Installation**
+You can download the per-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress it.  
 ## **Building from Source**
 Pyramid uses [Maven](https://maven.apache.org/) for its build system.
 
