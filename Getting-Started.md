@@ -2,11 +2,11 @@
 ## **Installation**
 Per-compiled packages can be downloaded from the [project release page](https://github.com/cheng-li/pyramid/releases). After decompressing the downloaded file, you will see a directory named pyramid (with some version number). Move into the directory and type 
 
-`./pyramid welcome config/welcome.properties`.
+`./pyramid welcome config/welcome.properties`
 ## **Usage**
 All commands are in the following format:
 
-`./pyramid <app_name> <properties_file>`.
+`./pyramid <app_name> <properties_file>`
 
 The `<app_name>` is case-insensitive.
 
