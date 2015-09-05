@@ -1,3 +1,3 @@
 Welcome to the pyramid wiki!
 
-See [Installation](https://github.com/cheng-li/pyramid/wiki/Installation)
+See [Getting Started](https://github.com/cheng-li/pyramid/wiki/Getting-Started)
