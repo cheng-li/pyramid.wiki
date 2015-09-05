@@ -1,6 +1,6 @@
 ## **Requirements**
 ## **Installation**
-Per-compiled packages can be downloaded from the [project release page](https://github.com/cheng-li/pyramid/releases). After decompressing it, you will see a directory called pyramid-<version>.  
+Per-compiled packages can be downloaded from the [project release page](https://github.com/cheng-li/pyramid/releases). After decompressing the downloaded file, you will see a directory named pyramid (with some version number). Move into the directory and type `./pyramid welcome config/welcome.properties`.
 ## **Building from Source**
 Pyramid uses [Maven](https://maven.apache.org/) for its build system.
 
