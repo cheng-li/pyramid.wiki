@@ -5,7 +5,7 @@ Pyramid doesn't require any installation effort. You can simply download a per-c
 `./pyramid welcome config/welcome.properties`
 
 A welcome message will show up on your screen.
-## **Usage**
+## **Command Line Usage**
 All commands are in the following format:
 
 `./pyramid <app_name> <properties_file>`
