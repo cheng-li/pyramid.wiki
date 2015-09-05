@@ -1,8 +1,10 @@
 ## **Requirements**
 ## **Installation**
-Per-compiled packages can be downloaded from the [project release page](https://github.com/cheng-li/pyramid/releases). After decompressing the downloaded file, you will see a directory named pyramid (with some version number). Move into the directory and type 
+Pyramid doesn't require any installation effort. You can simply download a per-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the directory and type 
 
 `./pyramid welcome config/welcome.properties`
+
+A welcome message will be shown on your screen.
 ## **Usage**
 All commands are in the following format:
 
