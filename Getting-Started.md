@@ -1,6 +1,6 @@
 ## **Requirements**
 ## **Installation**
-Pyramid doesn't require any installation effort. You can simply download a per-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the directory and type 
+Pyramid doesn't require any installation effort. You can simply download a per-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the created folder and type 
 
 `./pyramid welcome config/welcome.properties`
 
