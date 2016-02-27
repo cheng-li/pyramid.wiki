@@ -1,1 +1,1 @@
-## List of available applications
+## Command Line Applications
