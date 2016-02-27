@@ -1,5 +1,5 @@
 ## **Requirements**
-If you just want to use pyramid as a command line tool, all you need is [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html).
+If you just want to use pyramid as a command line tool, all you need is [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
 If you are a Java developer and wish to call pyramid Java APIs, you will also need [Maven](https://maven.apache.org/).
 
