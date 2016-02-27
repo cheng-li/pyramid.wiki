@@ -1,4 +1,8 @@
 ## **Requirements**
+If you just want to use pyramid as a command line tool, all you need is Java 8(http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html).
+
+If you are a Java developer and wish to call pyramid Java APIs, you will also need Maven(https://maven.apache.org/).
+
 ## **Installation**
 Pyramid doesn't require any installation effort. You can simply download a pre-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the created folder and type 
 
