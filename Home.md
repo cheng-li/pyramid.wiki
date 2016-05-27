@@ -1,3 +1,17 @@
+# Pyramid 
+
+## A Java Machine Learning Library
+
+Pyramid is a Java machine learning library which implements many state-of-the-art machine learning algorithms, including
+
+* Binary and Multi-class classification algorithms:
+    * Logistic Regression with L1 regularization (Lasso), L2 regularization (Ridge) and L1+L2 regularization (Elasticnet)
+    * Gradient boosted trees
+* Multi-label classification algorithms:
+* Regression algorithms:
+* Learning to rank algorithms:
+
+
 ## **Requirements**
 If you just want to use pyramid as a command line tool, all you need is [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
