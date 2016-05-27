@@ -19,6 +19,10 @@ Pyramid is a Java machine learning library which implements many state-of-the-ar
     * Gradient Boosted Trees
 * Learning to rank algorithms:
     * LambdaMART
+* Clustering: 
+    * K Means
+    * Gaussian Mixture
+    * Bernoulli Mixture
 
 
 ## **Requirements**
