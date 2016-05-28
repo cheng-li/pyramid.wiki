@@ -63,4 +63,4 @@ Pyramid uses [Maven](https://maven.apache.org/) for its build system.
 To compile and package the project, simply run the `mvn clean package -DskipTests` command in the cloned directory. The compressed package will be created under the target/releases directory. Just decompress either the .zip file or the .tar.gz file and you are done.
 
 ## Feedback
-We welcome your feedback on the package. To ask questions, request new features or report bugs, please email chengli.email@gmail.com.
+We welcome your feedback on the package. To ask questions, request new features or report bugs, please email Cheng Li (chengli.email@gmail.com).
