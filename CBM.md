@@ -4,7 +4,7 @@ The Pyramid package implements the "Conditional Bernoulli Mixtures" algorithm as
 
 [**Conditional Bernoulli Mixtures for Multi-label Classification**](http://www.chengli.io/publications/li2016conditional.html).  
 Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.  
-In Proceedings of the 33rd International Conference on Machine Learning (ICML), New York City, NY, 2016.
+In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
 
 ## Citation
