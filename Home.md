@@ -16,7 +16,7 @@ Pyramid is a Java machine learning library which implements many state-of-the-ar
     * Power Set
     * Probabilistic Classifier Chain (PCC)
     * Conditional Random Field (CRF)
-    * Conditional Bernoulli Mixture (CBM)
+    * [Conditional Bernoulli Mixture (CBM)](https://github.com/cheng-li/pyramid/wiki/CBM)
 * Regression algorithms:
     * Linear Regression with L1 regularization (Lasso), L2 regularization (Ridge) and L1+L2 regularization (Elastic-net)
     * Variational Bayesian Linear Regression
