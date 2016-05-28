@@ -1,3 +1,5 @@
+# Conditional Bernoulli Mixtures
+
 The Pyramid package implements the "Conditional Bernoulli Mixtures" algorithm as described in the paper
 
 [Conditional Bernoulli Mixtures for Multi-label Classification](http://www.chengli.io/publications/li2016conditional.html).
