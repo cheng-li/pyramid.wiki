@@ -1,4 +1,4 @@
-# Home
-# Algorithms
+Home
+Algorithms
 * CBM
 * CRF
