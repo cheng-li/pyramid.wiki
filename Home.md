@@ -58,7 +58,7 @@ Example:
 
 or
 
-`./pyramid app1 config/app1.properties`
+`./pyramid cbm config/cbm.properties`
 ## **Building from Source**
 Pyramid uses [Maven](https://maven.apache.org/) for its build system.
 
