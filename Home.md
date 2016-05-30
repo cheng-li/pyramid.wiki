@@ -46,9 +46,9 @@ All commands are in the following format:
 
 `./pyramid <app_name> <properties_file>`
 
-The `<app_name>` is case-insensitive.
+The `<app_name>` is the algorithm/application name and is case-insensitive.
 
-The `<properties_file>` can be specified by either an absolute or a relative path.
+The `<properties_file>` is the only direct input file for the program. It is used to provide all program configurations, such as input dataset path, program output path, and learning algorithm hyper parameters. The `<properties_file>` can be specified by either an absolute or a relative path.
 
 Example: 
 
