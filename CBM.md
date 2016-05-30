@@ -15,7 +15,8 @@ where the `cbm.properties` file specifies all the algorithm parameters, as expla
 
 # Properties
 
-You can specify input, output and hyper parameters in a properties file (a plain text file with each line being a key value pair). A sample properties file is shown below. This sample properties file can also be found in the `config` folder, with name `cbm.properties`.
+The input, output and hyper parameters are specified in a properties file (a plain text file with each line being a key value pair). A sample properties file is shown below. This sample properties file can also be found in the `config` folder, with name `cbm.properties`. You can modify this file to set up the the correct dataset paths on your computer and experiment with different parameters.
+
 ```
 # path to input train data
 input.trainData=/scratch/wang.bin/trec.data/scene/data_sets/train
