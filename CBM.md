@@ -6,6 +6,12 @@ The Pyramid package implements the "Conditional Bernoulli Mixtures" algorithm as
 Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.  
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
+# Usage
+To run the CBM algorithm, just type
+
+`./pyramid cbm config/cbm.properties`
+
+where the `cbm.properties` file specifies all the algorithm parameters, as explained below.
 
 # Properties
 
