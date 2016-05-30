@@ -7,7 +7,7 @@ Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
 # Usage
-To run the CBM algorithm, just type
+To run the CBM algorithm, please just type
 
 `./pyramid cbm config/cbm.properties`
 
