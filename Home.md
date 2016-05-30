@@ -36,7 +36,7 @@ If you just want to use pyramid as a command line tool (which is very simple), a
 If you are also a Java developer and wish to call Pyramid Java APIs, you will also need [Maven](https://maven.apache.org/).
 
 ## **Setup**
-Pyramid doesn't require any installation effort. You can simply download the latest pre-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the created folder and type 
+Pyramid doesn't require any installation effort. All you need is downloading the latest [pre-compiled package] (https://github.com/cheng-li/pyramid/releases) and decompressing it. Now you can move into the created folder and type 
 
 `./pyramid welcome config/welcome.properties`
 
