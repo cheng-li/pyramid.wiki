@@ -77,7 +77,12 @@ boost.shrinkageBinary=0.1
 boost.shrinkageMultiClass=0.1
 ```
 
+## Sample Datasets
+The sample multi-label datasets used in the CBM paper can be downloaded here: 
 
+[SCENE](https://www.dropbox.com/s/4g53fhj5lsy9ktw/scene.zip?dl=0), [RCV1](https://www.dropbox.com/s/p1tvxr09x76g7a9/rcv1.zip?dl=0), [TMC2007](https://www.dropbox.com/s/unus3uc1ykkjka0/tmc2007.zip?dl=0), [MEDIAMILL](https://www.dropbox.com/s/hhb2zf6yybfyaed/mediamill.zip?dl=0), [NUSWIDE](https://www.dropbox.com/s/33ievz0tr9yy6l3/nuswide.zip?dl=0)
+
+These datasets are taken from the LibSVM and Mulan package, and reformatted to work with Pyramid.
 
 ## Citation
 To cite the algorithm, please use the following bibtex entry
@@ -88,5 +93,4 @@ To cite the algorithm, please use the following bibtex entry
   booktitle=	{Proceedings of the 33rd International Conference on Machine Learning},  
   year=	{2016},  
   month=	{June},  
-  note=	{To appear.}  
-  }
+  note=	{To appear.}}
