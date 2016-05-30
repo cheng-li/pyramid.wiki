@@ -33,7 +33,7 @@ _At the moment, not all algorithms are released yet. We are actively working on 
 ## **Requirements**
 If you just want to use pyramid as a command line tool (which is very simple), all you need is [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-If you are a Java developer and wish to call pyramid Java APIs, you will also need [Maven](https://maven.apache.org/).
+If you are also a Java developer and wish to call Pyramid Java APIs, you will also need [Maven](https://maven.apache.org/).
 
 ## **Setup**
 Pyramid doesn't require any installation effort. You can simply download the latest pre-compiled package from the [project release page](https://github.com/cheng-li/pyramid/releases). Decompress the file, move into the created folder and type 
