@@ -1,10 +1,12 @@
 # Conditional Bernoulli Mixtures
 
-Pyramid implements the "Conditional Bernoulli Mixtures" algorithm described in the paper
+Pyramid implements the "Conditional Bernoulli Mixtures (CBM)" algorithm described in the paper
 
 [**Conditional Bernoulli Mixtures for Multi-label Classification**](http://www.chengli.io/publications/li2016conditional.html).  
 Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.  
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
+
+CBM is designed to capture label dependencies and provide accurate predictions for multi-label classification problems.
 
 # Usage
 To run the CBM algorithm, please just type
