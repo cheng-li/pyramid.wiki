@@ -13,7 +13,7 @@ To run the CBM algorithm, please just type
 
 where the `cbm.properties` file specifies all the algorithm parameters, as explained below.
 
-# Properties
+# Program Properties
 
 The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. This file can also be found in the `config` folder associated with the release, with the name `cbm.properties`. You can modify this file to set up the the correct dataset paths on your computer and experiment with different parameters.
 
