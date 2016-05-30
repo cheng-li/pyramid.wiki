@@ -29,7 +29,7 @@ Pyramid is a Java machine learning library which implements many state-of-the-ar
     * Gaussian Mixture
     * Bernoulli Mixture
 
-
+At the moment, not all algorithms are released yet. We are actively working on tidying up there source files and will release a few at a time.
 ## **Requirements**
 If you just want to use pyramid as a command line tool, all you need is [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
@@ -40,7 +40,7 @@ Pyramid doesn't require any installation effort. You can simply download a pre-c
 
 `./pyramid welcome config/welcome.properties`
 
-A welcome message will show up on your screen.
+You will see a welcome message and that means everything works properly.
 ## **Command Line Usage**
 All commands are in the following format:
 
