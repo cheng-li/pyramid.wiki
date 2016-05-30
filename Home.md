@@ -42,7 +42,7 @@ Pyramid doesn't require any installation effort. All you need is downloading the
 
 You will see a welcome message and that means everything is working perfectly.
 ## **Command Line Usage**
-All commands are in the following format:
+All algorithms implemented in Pyramid can be run though a simple command. All commands have the following format:
 
 `./pyramid <app_name> <properties_file>`
 
