@@ -40,7 +40,7 @@ Pyramid doesn't require any installation effort. You can simply download a pre-c
 
 `./pyramid welcome config/welcome.properties`
 
-You will see a welcome message and that means everything works properly.
+You will see a welcome message and that means everything is working perfectly.
 ## **Command Line Usage**
 All commands are in the following format:
 
