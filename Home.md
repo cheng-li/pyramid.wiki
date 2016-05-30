@@ -46,7 +46,9 @@ All commands are in the following format:
 
 `./pyramid <app_name> <properties_file>`
 
-The `<app_name>` is the algorithm/application name and is case-insensitive.
+`pyramid` is a launcher script which invokes an algorithm/application specified by the user.
+
+The `<app_name>` is the algorithm/application name and is case-insensitive. The list of available algorithms and  applications can be found in the Wiki.
 
 The `<properties_file>` is the only direct input file for the program. It is used to provide all program configurations, such as input dataset path, program output path, and learning algorithm hyper parameters. The `<properties_file>` can be specified by either an absolute or a relative path.
 
