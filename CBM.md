@@ -94,5 +94,4 @@ To cite the algorithm, please use the following bibtex entry
   title=	{Conditional Bernoulli Mixtures for Multi-label Classification},  
   booktitle=	{Proceedings of the 33rd International Conference on Machine Learning},  
   year=	{2016},  
-  month=	{June},  
-  note=	{To appear.}}
+  pages={2482--2491}}
