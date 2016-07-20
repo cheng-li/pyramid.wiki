@@ -4,6 +4,10 @@ At the moment, the program launcher `pyramid` is only provided for Mac and Linux
 
 `D:\pyramid-0.5.3>java -cp lib\* edu.neu.ccs.pyramid.application.AppLauncher welcome config\welcome.properties`
 
+You can also set other JVM arguments such as memory allocation here:
+
+`D:\pyramid-0.5.3>java -Xms5g -Xmx10g -cp lib\* edu.neu.ccs.pyramid.application.AppLauncher welcome config\welcome.properties`
+
 We will provide a convenient program launcher for Windows users soon. 
 
 ## Properties file
