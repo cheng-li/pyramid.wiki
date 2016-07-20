@@ -1,6 +1,6 @@
 
 ## Launching the program
-At the moment, the program launcher `pyramid` is only provided for Mac and Linux users. If you are a Windows user, please launch the program from command prompt. 
+At the moment, the program launcher `pyramid` is only provided for Mac and Linux users. If you are a Windows user, you can launch the program from command prompt like this:
 
 `D:\pyramid-0.5.3>java -cp lib\* edu.neu.ccs.pyramid.application.AppLauncher welcome config\welcome.properties`
 
