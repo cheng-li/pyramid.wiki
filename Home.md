@@ -42,7 +42,7 @@ Pyramid doesn't require any installation effort. All you need is downloading the
 
 You will see a welcome message and that means everything is working perfectly.
 
-Windows users please see the [notes](https://github.com/cheng-li/pyramid/wiki/Note-for-Windows-Users).
+Windows users please see the [notes](https://github.com/cheng-li/pyramid/wiki/Notes-for-Windows-Users).
 ## **Command Line Usage**
 All algorithms implemented in Pyramid can be run though a simple command. All commands have the following format:
 
