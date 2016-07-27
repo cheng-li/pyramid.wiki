@@ -82,11 +82,11 @@ boost.shrinkageMultiClass=0.1
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper can be downloaded here: 
 
-[SCENE](https://www.dropbox.com/s/4g53fhj5lsy9ktw/scene.zip?dl=0), [RCV1](https://www.dropbox.com/s/p1tvxr09x76g7a9/rcv1.zip?dl=0), [TMC2007](https://www.dropbox.com/s/unus3uc1ykkjka0/tmc2007.zip?dl=0), [MEDIAMILL](https://www.dropbox.com/s/hhb2zf6yybfyaed/mediamill.zip?dl=0), [NUSWIDE](https://www.dropbox.com/s/33ievz0tr9yy6l3/nuswide.zip?dl=0), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)
+[SCENE](https://www.dropbox.com/s/4g53fhj5lsy9ktw/scene.zip?dl=0), [RCV1](https://www.dropbox.com/s/p1tvxr09x76g7a9/rcv1.zip?dl=0), [TMC2007](https://www.dropbox.com/s/unus3uc1ykkjka0/tmc2007.zip?dl=0), [MEDIAMILL](https://www.dropbox.com/s/hhb2zf6yybfyaed/mediamill.zip?dl=0), [NUSWIDE](https://www.dropbox.com/s/33ievz0tr9yy6l3/nuswide.zip?dl=0)
 
 Some other datasets:
 
-[YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip), 
+[YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)
 
 These datasets are taken from the LibSVM, Mulan and Meka packages, and reformatted to work with Pyramid.
 
