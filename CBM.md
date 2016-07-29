@@ -80,7 +80,7 @@ boost.shrinkageMultiClass=0.1
 ```
 
 ## Sample Datasets
-The sample multi-label datasets used in the CBM paper can be downloaded here: 
+The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded here: 
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
@@ -89,15 +89,13 @@ The sample multi-label datasets used in the CBM paper can be downloaded here:
 | TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 | MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 | NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-
-
-[SCENE](https://www.dropbox.com/s/4g53fhj5lsy9ktw/scene.zip?dl=0), [RCV1](https://www.dropbox.com/s/p1tvxr09x76g7a9/rcv1.zip?dl=0), [TMC2007](https://www.dropbox.com/s/unus3uc1ykkjka0/tmc2007.zip?dl=0), [MEDIAMILL](https://www.dropbox.com/s/hhb2zf6yybfyaed/mediamill.zip?dl=0), [NUSWIDE](https://www.dropbox.com/s/33ievz0tr9yy6l3/nuswide.zip?dl=0)
+| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 
 Some other datasets:
 
 [YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) (from LIBSVM), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) (from Mulan), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) (from Meka), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) (from Meka)
 
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid.
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code.
 
 ## Citation
 To cite the algorithm, please use the following bibtex entry
