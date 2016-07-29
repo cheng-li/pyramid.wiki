@@ -90,12 +90,14 @@ The sample multi-label datasets used in the CBM paper together with some other c
 | MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 | NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 | YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
+| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
+| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
 
 Some other datasets:
 
 [YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) (from LIBSVM), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) (from Mulan), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) (from Meka), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) (from Meka)
 
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code.
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison. 
 
 ## Citation
 To cite the algorithm, please use the following bibtex entry
