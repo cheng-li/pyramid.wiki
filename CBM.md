@@ -84,7 +84,7 @@ The sample multi-label datasets used in the CBM paper can be downloaded here:
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  |Content Cell  |
+| SCENE  | [download]((https://www.dropbox.com/s/4g53fhj5lsy9ktw/scene.zip?dl=0)) |Content Cell  |
 | Content Cell  | Content Cell  |Content Cell |
 
 
