@@ -84,17 +84,17 @@ The sample multi-label datasets used in the CBM paper together with some other c
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
-| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/rcv1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
-| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip)  |
+| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/scene.zip)  |
+| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/rcv1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/rcv1.zip)  |
+| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/tmc2007.zip)  |
+| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip)  |
+| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip)  |
+| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip)  |
+| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip)  |
+| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip)  |
+| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip)  |
+| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip)  |
+| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)  |
 
 These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison. 
 
