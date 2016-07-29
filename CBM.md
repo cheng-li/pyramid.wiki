@@ -86,7 +86,7 @@ The sample multi-label datasets used in the CBM paper can be downloaded here:
 
 Some other datasets:
 
-[YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)
+[YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) (from [LIBSVM](http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html)), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)
 
 These datasets are taken from the LibSVM, Mulan and Meka packages, and reformatted to work with Pyramid.
 
