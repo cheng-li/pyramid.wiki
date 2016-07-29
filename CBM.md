@@ -88,7 +88,7 @@ Some other datasets:
 
 [YEAST](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) (from LIBSVM), [EMOTIONS](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) (from Mulan), [MEDICAL](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip), [ENRON](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip), [BIBTEX](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip), [SLASHDOT](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip)
 
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), Mulan and Meka packages, and reformatted to work with Pyramid.
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and Meka packages, and reformatted to work with Pyramid.
 
 ## Citation
 To cite the algorithm, please use the following bibtex entry
