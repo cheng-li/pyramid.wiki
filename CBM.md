@@ -95,6 +95,7 @@ The sample multi-label datasets used in the CBM paper together with some other c
 | ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/enron.zip)  |
 | BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/bibtex.zip)  |
 | SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/slashdot.zip)  |
+| OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/ohsumed.zip)  |
 
 These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison. 
 
