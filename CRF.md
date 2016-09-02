@@ -1,0 +1,1 @@
+Pair-wise Conditional Random Fields for multi-label classification
