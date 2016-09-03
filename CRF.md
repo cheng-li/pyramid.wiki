@@ -8,7 +8,7 @@ Nadia Ghamrawi and Andrew McCallum.
 
 In proceedings of the 14th ACM international conference on Information and knowledge management. ACM, 2005.
 
-Pair-wise CRF is a log-linear model and captures pair-wise label dependencies. The paper describes three model variants, and the one implemented here is called "CML" in the paper. This implementation uses LBFGS for training and "supported inference" for inference.
+Pair-wise CRF is a log-linear model and captures pair-wise label dependencies. The paper describes three model variants, and the one implemented here is called "CML" in the paper. This implementation uses L-BFGS for training and "supported inference" for inference.
 
 ## Usage
 To run the pair-wise CRF algorithm, please just type
