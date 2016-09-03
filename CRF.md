@@ -11,4 +11,4 @@ In proceedings of the 14th ACM international conference on Information and knowl
 Pair-wise CRF is a log-linear model and captures pair-wise label dependencies. The paper describes three model variants, and the one implemented here is called "CML" in the paper. For inference, the implementation uses "supported inference".
 
 # Source Code
-View [source code](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) related to CRF.
+The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
