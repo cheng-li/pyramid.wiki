@@ -1,4 +1,4 @@
-## Conditional Bernoulli Mixtures
+# Conditional Bernoulli Mixtures
 
 Pyramid implements the "Conditional Bernoulli Mixtures (CBM)" algorithm described in the paper
 
