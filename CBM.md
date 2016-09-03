@@ -28,11 +28,22 @@ input.testData=/scratch/wang.bin/trec.data/scene/data_sets/test
 
 # matrix format; can be dense, sparse_random or sparse_sequential
 # use sparse format for text data with large number of sparse features to save memory
-# sparse_sequential should be avoided when boosting is used; use sparse_random for boosting
+# use dense or sparse_random for boosting
+# use dense or sparse_sequential for logistic regression
 input.matrixType=dense
 
 # folder for the program output
 output=/scratch/li.che/projects/pyramid/archives/exp211/scene/101
+
+# train the model on the training set
+train=true
+
+# test the model on the test set
+test=true
+
+# to achieve optimal prediction under which target measure 
+# subsetAccuracy or instanceFMeasure
+predict.target=subsetAccuracy
 
 # number of clusters in the CBM
 mixture.numClusters=20
