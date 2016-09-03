@@ -94,24 +94,7 @@ boost.shrinkageMultiClass=0.1
 The source code files related to CBM can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/cbm) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App5.java).
 
 ## Sample Datasets
-The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded here: 
-
-| Dataset  | Pyramid format | Arff format |
-| ------------- | ------------- |------------- |
-| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/scene.zip)  |
-| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/rcv1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/rcv1.zip)  |
-| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/tmc2007.zip)  |
-| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/mediamill.zip)  |
-| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/nuswide.zip)  |
-| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/yeast.zip)  |
-| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/emotions.zip)  |
-| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/medical.zip)  |
-| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/enron.zip)  |
-| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/bibtex.zip)  |
-| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/slashdot.zip)  |
-| OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/ohsumed.zip)  |
-
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison. 
+The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
 
 ## Citation
 To cite the algorithm, please use the following bibtex entry
