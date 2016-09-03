@@ -4,7 +4,7 @@ Pyramid implements the pair-wise Conditional Random Field algorithm for multi-la
 
 Collective multi-label classification.
 
-Ghamrawi, Nadia, and Andrew McCallum. 
+Nadia Ghamrawi and Andrew McCallum. 
 
 In proceedings of the 14th ACM international conference on Information and knowledge management. ACM, 2005.
 
