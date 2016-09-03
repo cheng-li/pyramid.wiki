@@ -1,4 +1,4 @@
-# Conditional Bernoulli Mixtures
+## Conditional Bernoulli Mixtures
 
 Pyramid implements the "Conditional Bernoulli Mixtures (CBM)" algorithm described in the paper
 
@@ -8,14 +8,14 @@ In Proceedings of the 33rd International Conference on Machine Learning (ICML), 
 
 CBM is designed to capture label dependencies and provide accurate predictions for multi-label classification problems.
 
-# Usage
+## Usage
 To run the CBM algorithm, please just type
 
 `./pyramid cbm config/cbm.properties`
 
 where the `cbm.properties` file specifies all the algorithm parameters, as explained below.
 
-# Program Properties
+## Program Properties
 
 The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. The same file can also be found in the `config` folder associated with the code release. You can modify this file to set up the the correct dataset paths on your computer and experiment with different model parameters.
 
