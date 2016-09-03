@@ -80,7 +80,7 @@ boost.shrinkageMultiClass=0.1
 ```
 
 ## Source Code
-The source code files related to CBM can be found at [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/cbm) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App5.java).
+The source code files related to CBM can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/cbm) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App5.java).
 
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded here: 
