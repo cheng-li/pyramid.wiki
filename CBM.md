@@ -41,10 +41,6 @@ train=true
 # test the model on the test set
 test=true
 
-# to achieve optimal prediction under which target measure 
-# subsetAccuracy or instanceFMeasure
-predict.target=subsetAccuracy
-
 # number of clusters in the CBM
 mixture.numClusters=20
 
@@ -69,6 +65,10 @@ train.initialize=true
 # false = do not allow empty prediction
 # auto = allow empty prediction only if the training set contains empty label sets
 predict.allowEmpty=auto
+
+# to achieve optimal prediction under which target measure 
+# subsetAccuracy or instanceFMeasure
+predict.target=subsetAccuracy
 
 ########## EM ###########
 em.numIterations=10
