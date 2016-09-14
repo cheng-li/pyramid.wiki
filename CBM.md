@@ -41,7 +41,7 @@ train=true
 # test the model on the test set
 test=true
 
-# number of clusters in the CBM
+# number of components in the CBM
 mixture.numClusters=20
 
 # type of the multi-class classifier in CBM; supported type: lr (for Logistic Regression) or boost (for Gradient Boosting)
@@ -60,17 +60,8 @@ train.warmStart=false
 # whether to initialize CBM with BM; if true, 10 BM models with be trained and the best one will be kept as the initialization of CBM
 train.initialize=true
 
-# whether to allow empty subset to be predicted; 
-# true = allow empty prediction
-# false = do not allow empty prediction
-# auto = allow empty prediction only if the training set contains empty label sets
-predict.allowEmpty=auto
-
-# to achieve optimal prediction under which target measure 
-# subsetAccuracy or instanceFMeasure
-predict.target=subsetAccuracy
-
 ########## EM ###########
+# number of EM iterations
 em.numIterations=10
 
 ####### logistic regression #####
@@ -82,12 +73,26 @@ lr.binaryVariance=1.0
 # how many boosting iterations to run (i.e., number of trees to add) in each M step of the EM loop
 boost.numIterationsBinary=20
 boost.numIterationsMultiClass=20
+
 # number of leaves in the regression tree
 boost.numLeavesBinary=5
 boost.numLeavesMultiClass=5
+
 # shrinkage of boosting
 boost.shrinkageBinary=0.1
 boost.shrinkageMultiClass=0.1
+
+######### prediction ########
+
+# whether to allow empty subset to be predicted; 
+# true = allow empty prediction
+# false = do not allow empty prediction
+# auto = allow empty prediction only if the training set contains empty label sets
+predict.allowEmpty=auto
+
+# to achieve optimal prediction under which target measure 
+# subsetAccuracy or instanceFMeasure
+predict.target=subsetAccuracy
 ```
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
