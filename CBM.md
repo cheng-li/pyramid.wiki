@@ -11,7 +11,7 @@ CBM is designed to capture label dependencies and provide accurate predictions f
 ## Usage
 To run the CBM algorithm, please just type
 
-`./pyramid cbm config/cbm.properties`
+`./pyramid config/cbm.properties`
 
 where the `cbm.properties` file specifies all the algorithm parameters, as explained below.
 
@@ -21,10 +21,10 @@ The properties file (a plain text file with each line being a key value pair) sp
 
 ```
 # path to input train data
-input.trainData=/scratch/wang.bin/trec.data/scene/data_sets/train
+input.trainData=/Users/chengli/Datasets/scene/data_sets/train
 
 # path to input test data
-input.testData=/scratch/wang.bin/trec.data/scene/data_sets/test
+input.testData=/Users/chengli/Datasets/scene/data_sets/test
 
 # matrix format; can be dense, sparse_random or sparse_sequential
 # use sparse format for text data with large number of sparse features to save memory
@@ -33,7 +33,7 @@ input.testData=/scratch/wang.bin/trec.data/scene/data_sets/test
 input.matrixType=dense
 
 # folder for the program output
-output=/scratch/li.che/projects/pyramid/archives/exp211/scene/101
+output=/Users/chengli/tmp/out
 
 # train the model on the training set
 train=true
@@ -93,6 +93,10 @@ predict.allowEmpty=auto
 # to achieve optimal prediction under which target measure 
 # subsetAccuracy or instanceFMeasure
 predict.target=subsetAccuracy
+
+# the internal Java class name for this application. 
+# users do not need to modify this.
+pyramid.class=App5
 ```
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
