@@ -1,4 +1,4 @@
-## Binary multi-class classification datasets
+## Binary and multi-class classification datasets
 
 ## Regression datasets
 
