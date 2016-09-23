@@ -21,7 +21,7 @@ Pyramid is a Java machine learning library which implements many state-of-the-ar
     * Linear Regression with L1 regularization (Lasso), L2 regularization (Ridge) and L1+L2 regularization (Elastic-net)
     * Variational Bayesian Linear Regression
     * Regression Tree
-    * Gradient Boosted Trees
+    * [Gradient Boosted Trees](https://github.com/cheng-li/pyramid/wiki/GB-Regressor)
 * Learning to rank algorithms:
     * LambdaMART
 * Clustering: 
