@@ -1,3 +1,11 @@
+## Binary multi-class classification datasets
+
+## Regression datasets
+
+
+
+## Multi-label classification datasets
+
 Some commonly used multi-label classification datasets can be downloaded here. These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison.  
 
 | Dataset  | Pyramid format | Arff format |
