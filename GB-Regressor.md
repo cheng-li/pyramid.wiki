@@ -65,4 +65,4 @@ pyramid.class=GBRegressor
 Some sample regression datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
 
 ## Source Code
-The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
+The source code files related to gradient boosting regressor can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
