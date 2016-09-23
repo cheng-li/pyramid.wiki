@@ -62,7 +62,7 @@ train.showProgress.interval=1
 pyramid.class=GBRegressor
 ```
 ## Sample Datasets
-Some commonly used regression datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
+Some sample regression datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
 
 ## Source Code
 The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
