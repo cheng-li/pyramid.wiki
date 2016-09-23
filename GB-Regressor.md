@@ -2,7 +2,7 @@ Pyramid implements the gradient boosting algorithm with squared loss for regress
 
 Friedman, Jerome H. "Greedy function approximation: a gradient boosting machine." Annals of statistics (2001): 1189-1232.
 
-This algorithm has multiple names: gradient boosting (GB), gradient boosted decision trees (GBDT) or least square boost (LS Boost).
+In the literature, this algorithm has several names: gradient boosting (GB), gradient boosted decision trees (GBDT) or least square boost (LS Boost).
 
 This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides a gentle introduction to gradient boosting.
 
