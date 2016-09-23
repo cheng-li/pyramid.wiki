@@ -24,8 +24,10 @@ The properties file (a plain text file with each line being a key value pair) sp
 ```
 # path to the input training data
 input.trainData=/scratch/wang.bin/trec.data/medical/data_sets/train
+
 # path to the input test data
 input.testData=/scratch/wang.bin/trec.data/medical/data_sets/test
+
 # where to save the model and prediction
 output.folder=/scratch/li.che/projects/pyramid/archives/crf/medical/1
 
@@ -40,8 +42,10 @@ train.gaussianVariance=1
 
 # show training performance after every k iterations
 train.showProgress.interval=5
+
 # generate reports for prediction
 train.generateReports=true
+
 # the training will stop when the objective value converges or it reaches the max number of iterations
 train.maxIteration=500
 
