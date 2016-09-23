@@ -13,7 +13,7 @@ Pair-wise CRF is a log-linear model and captures pair-wise label dependencies. T
 ## Usage
 To run the pair-wise CRF algorithm, please just type
 
-`./pyramid crf config/crf.properties`
+`./pyramid config/crf.properties`
 
 where the `crf.properties` file specifies all the algorithm parameters, as explained below.
 
@@ -52,6 +52,10 @@ predict.target=subsetAccuracy
 # only display labels with marginal probabilities above the threshold in reports; 
 # this value does not affect prediction; it makes the display nicer
 report.classProbThreshold=0.4
+
+# the internal Java class name for this application. 
+# users do not need to modify this.
+pyramid.class=App6
 ```
 ## Sample Datasets
 Some commonly used multi-label classification datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
