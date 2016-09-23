@@ -56,7 +56,7 @@ or
 
 `./pyramid config/cbm.properties`
 
-`pyramid` is a launcher script and `<properties_file>` specifies the name of the algorithm and all necessary parameters, such as input dataset path, program output path, and learning algorithm hyper parameters. The `<properties_file>` can be specified by either an absolute or a relative path.
+`pyramid` is a launcher script and `<properties_file>` specifies the name of the algorithm and all necessary parameters, such as the input data, output folder, and learning algorithm hyper parameters. The `<properties_file>` can be specified by either an absolute or a relative path.
 
 To run different algorithms, you just need to provide different properties files. The list of available algorithms and their corresponding properties files can be found in the Wiki.
  
