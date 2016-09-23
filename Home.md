@@ -44,7 +44,7 @@ You will see a welcome message and that means everything is working perfectly.
 
 Windows users please see the [notes](https://github.com/cheng-li/pyramid/wiki/Notes-for-Windows-Users).
 ## **Command Line Usage**
-All algorithms/functions implemented in Pyramid can be run though a simple command. All commands have the following format:
+All algorithms/functions implemented in Pyramid can be run though a simple command, with the following format:
 
 `./pyramid <properties_file>`
 
