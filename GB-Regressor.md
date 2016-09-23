@@ -3,3 +3,57 @@ Pyramid implements the gradient boosting algorithm (GB, or GBDT) with squared lo
 Friedman, Jerome H. "Greedy function approximation: a gradient boosting machine." Annals of statistics (2001): 1189-1232.
 
 This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides a gentle introduction to gradient boosting.
+
+
+## Usage
+To run the gradient boosting regressor algorithm, please just type
+
+`./pyramid config/gb_regressor.properties`
+
+where the `gb_regressor.properties` file specifies all the algorithm parameters, as explained below.
+
+## Program Properties
+
+The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. The same file can also be found in the `config` folder associated with the code release. You can modify this file to set up the the correct dataset paths on your computer and experiment with different model parameters.
+
+```
+# path to input train data
+input.trainData=/Users/chengli/Datasets/abalone/train
+# path to input test data
+input.testData=/Users/chengli/Datasets/abalone/test
+# matrix format; can be dense or sparse
+# use sparse format for text data with large number of sparse features to save memory
+input.matrixType=dense
+
+# folder for the program output
+output.folder=/Users/chengli/tmp/out
+
+# train the model on the training set
+train=true
+
+# test the model on the test set
+test=true
+
+# number of training iterations
+train.numIterations=100
+# number of leaves in each tree
+train.numLeaves=2
+# shrinkage parameter applied to each tree; 
+# 0.1 is usually good
+train.shrinkage=0.1
+# whether to show training performance during training
+train.showTrainProgress=true
+# whether to show test performance during training
+train.showTestProgress=true
+# show the progress in every k iterations
+train.showProgress.interval=1
+
+# the internal Java class name for this application. 
+# users do not need to modify this.
+pyramid.class=GBRegressor
+```
+## Sample Datasets
+Some commonly used regression datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
+
+## Source Code
+The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
