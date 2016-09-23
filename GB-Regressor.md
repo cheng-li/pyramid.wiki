@@ -1,6 +1,8 @@
-Pyramid implements the gradient boosting algorithm (GB, or GBDT) with squared loss for regression tasks, as described in the paper:
+Pyramid implements the gradient boosting algorithm with squared loss for regression tasks, as described in the paper:
 
 Friedman, Jerome H. "Greedy function approximation: a gradient boosting machine." Annals of statistics (2001): 1189-1232.
+
+This algorithm has multiple names: gradient boosting (GB), gradient boosted decision trees (GBDT) or least square boost (LS Boost).
 
 This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides a gentle introduction to gradient boosting.
 
