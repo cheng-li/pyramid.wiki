@@ -10,9 +10,9 @@ This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides 
 ## Usage
 To run the gradient boosting regressor algorithm, please just type
 
-`./pyramid config/gb_regressor.properties`
+`./pyramid config/gb_classifier.properties`
 
-where the `gb_regressor.properties` file specifies all the algorithm parameters, as explained below.
+where the `gb_classifier.properties` file specifies all the algorithm parameters, as explained below.
 
 ## Program Properties
 
@@ -20,10 +20,10 @@ The properties file (a plain text file with each line being a key value pair) sp
 
 ```
 # path to input train data
-input.trainData=/Users/chengli/Datasets/abalone/train
+input.trainData=/Users/chengli/Datasets/mnist/train
 
 # path to input test data
-input.testData=/Users/chengli/Datasets/abalone/test
+input.testData=/Users/chengli/Datasets/mnist/test
 
 # matrix format; can be dense or sparse
 # use sparse format for text data with large number of sparse features to save memory
@@ -42,7 +42,7 @@ test=true
 train.numIterations=100
 
 # number of leaves in each tree
-train.numLeaves=2
+train.numLeaves=10
 
 # shrinkage parameter applied to each tree; 
 # 0.1 is usually good
@@ -59,10 +59,10 @@ train.showProgress.interval=1
 
 # the internal Java class name for this application. 
 # users do not need to modify this.
-pyramid.class=GBRegressor
+pyramid.class=GBClassifier
 ```
 ## Sample Datasets
-Some sample regression datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
+Some sample classification datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Datasets). 
 
 ## Source Code
-The source code files related to gradient boosting regressor can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
+The source code files related to gradient boosting classifier can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
