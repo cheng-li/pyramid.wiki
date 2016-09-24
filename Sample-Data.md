@@ -17,6 +17,13 @@ In mulit-label datasets, each instance can have multiple labels, and we list all
 ```
 0,5,6 0:0.3 2:0.87
 ```
+All `config.txt` files must contain these three lines:
+```
+numDataPoints=7077
+numFeatures=49060
+missingValue=false
+```
+
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
