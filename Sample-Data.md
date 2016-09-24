@@ -23,7 +23,7 @@ Some datasets may have missing feature values and missing values as represented 
 ```
 Note that one should not confuse missing values with the feature value `0`. `0` means the feature value is known to be 0 (e.g. the medical test result is negative for the patient) while a missing value means that the value is unknown (e.g. the medical test is not conducted for the patient).  
 
-In Pyramid, some algorithms (e.g. gradient boosted trees) can automatically handle missing values while others cannot.
+In Pyramid, some algorithms such as gradient boosted trees can automatically handle missing values while others cannot.
 
 All `config.txt` files must contain these three lines:
 ```
