@@ -14,7 +14,7 @@ The rest of the line are `feature index:feature value` pairs. The feature index 
 ```
 5 0:0.3 1:0 2:0.87 3:0
 ```
-It's not mandatory to skip zero feature values -- listing them will not cause any trouble; but when the matrix is very sparse (i.e. has many zeros), skipping them will save a lot of space.
+It's not mandatory to skip zero feature values -- listing them is also ok; but when the matrix is very sparse (i.e. has many zeros), skipping them will save a lot of space.
 
 In mulit-label datasets, each instance can have multiple labels, and we list all labels at the beginning of the line:
 ```
