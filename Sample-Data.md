@@ -54,9 +54,10 @@ _(Occasionally, You may find some other auxiliary files such as `feature_list.se
 | Spam  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/spam.zip) |[UCI](https://archive.ics.uci.edu/ml/datasets/Spambase)  |
 
 
+# Sample Datasets
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid.
 
-
-## Regression datasets
+### Regression datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
 | Housing  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/housing.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#housing)  |
