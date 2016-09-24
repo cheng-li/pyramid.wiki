@@ -23,7 +23,10 @@ numDataPoints=7077
 numFeatures=49060
 missingValue=false
 ```
-Here `7077` and `49060` are the number of data points and number of features respectively. `missingValue=false` indicates that the dataset does not contain missing feature values. 
+Here `7077` and `49060` are the number of data points and number of features respectively. `missingValue=false` indicates that the dataset does not contain missing feature values. If a dataset contains missing features values, we need to set `missingValue=true` and prepresent missing values as `NaN`:
+```
+1 0:NaN 4:0.63 5:NaN 6:0.31 7:0.63 
+```
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
