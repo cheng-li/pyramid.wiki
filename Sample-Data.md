@@ -1,9 +1,9 @@
-## Data Format
+# Data Format
 Pyramid uses its own dataset format, which is quite similar to the one used in LIBSVM. 
 
 In Pyramid, each dataset is stored as a folder with two files in it, `feature_matrix.txt` and `config.txt`. `feature_matrix.txt` contains feature values and labels. `config.txt` contains meta information about the dataset such as number of data points and number of features.
 
-### Feature Matrix
+## Feature Matrix
 Each line in `feature_matrix.txt` represents a single instance. Here's an example:
 ```
 5 0:0.3 2:0.87
@@ -28,7 +28,7 @@ Note that one should not confuse missing values with the feature value `0`. `0` 
 
 In Pyramid, some algorithms such as gradient boosted trees can automatically handle missing values while others cannot.
 
-### Meta Information
+## Meta Information
 
 All `config.txt` files must contain these three lines:
 ```
@@ -55,9 +55,9 @@ _(Occasionally, You may find some other auxiliary files such as `feature_list.se
 
 
 # Sample Datasets
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid.
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [UCI](https://archive.ics.uci.edu/ml/datasets.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets), and reformatted to work with Pyramid.
 
-### Regression datasets
+## Regression datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
 | Housing  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/housing.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#housing)  |
@@ -66,7 +66,7 @@ These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/li
 
 ## Multi-label classification datasets
 
-Some commonly used multi-label classification datasets can be downloaded here. These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets) packages, and reformatted to work with Pyramid. Please use the Pyramid format when running our code. The Arff format is also provided to facilitate comparison.  
+Note: many multi-label packages work with Arff format. Please use the Pyramid format when running our code. The Arff format is provided to facilitate comparison.  
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
