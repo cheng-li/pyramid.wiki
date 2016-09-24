@@ -4,7 +4,7 @@ Pyramid uses its own dataset format, which is quite similar to the one used in L
 In Pyramid, each dataset is stored as a folder with two files in it, `feature_matrix.txt` and `config.txt`. `feature_matrix.txt` contains feature values and labels. `config.txt` contains meta information about the dataset such as number of data points and number of features.
 
 ### Feature Matrix
-Each line in `feature_matrix.txt` represents a single instance. The line below shows a sample instance.
+Each line in `feature_matrix.txt` represents a single instance. The line below shows an instance.
 ```
 5 0:0.3 2:0.87
 ```
@@ -20,7 +20,7 @@ In mulit-label datasets, each instance can have multiple labels, and we list all
 ```
 0,5,6 0:0.3 2:0.87
 ```
-Some datasets may have missing feature values and missing values as represented as `NaN`. The example instance below has the first feature and the sixth feature values missing.
+Some datasets may have missing feature values and missing values as represented as `NaN`. The example below has the first feature and the sixth feature values missing.
 ```
 1 0:NaN 4:0.63 5:NaN 6:0.31 7:0.63 
 ```
