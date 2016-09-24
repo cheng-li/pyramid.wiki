@@ -44,7 +44,7 @@ numClasses=10
 ```
 That's it. Here we list some sample datasets for you to play with in Pyramid. Also you can easily transform you own data into this format. 
 
-(Occasionally, You may find some other auxiliary files such as `feature_list.ser` or `label_translator.txt` in the given sample dataset or something like `pyramid.version=0.3.0` in the given `config.txt` files. These are generated sometimes by the program for additional analysis. You don't need to provide them.)
+_(Occasionally, You may find some other auxiliary files such as `feature_list.ser` or `label_translator.txt` in the given sample dataset or something like `pyramid.version=0.3.0` in the given `config.txt` files. These are generated sometimes by the program for additional analysis. You don't need to worry about them.)_
 
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
