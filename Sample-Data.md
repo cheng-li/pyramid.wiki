@@ -30,7 +30,7 @@ In Pyramid, some algorithms such as gradient boosted trees can automatically han
 
 ## Meta Information
 
-All `config.txt` files must contain these three lines:
+The `config.txt` file should contain these three lines:
 ```
 numDataPoints=7077
 numFeatures=49060
