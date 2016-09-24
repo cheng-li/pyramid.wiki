@@ -1,7 +1,7 @@
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
-| MNIST  | [download](https://www.dropbox.com/s/cr53zihpnq0jzbq/mnist.zip?dl=0) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
+| MNIST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mnist.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
 
 
 
