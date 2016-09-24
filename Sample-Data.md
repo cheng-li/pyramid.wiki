@@ -46,16 +46,15 @@ That's it. Here we list some sample datasets for you to play with in Pyramid. Al
 
 _(Occasionally, You may find some other auxiliary files such as `feature_list.ser` or `label_translator.txt` in the given sample dataset or something like `pyramid.version=0.3.0` in the given `config.txt` files. These are generated sometimes by the program for additional analysis. You don't need to worry about them.)_
 
+# Sample Datasets
+These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [UCI](https://archive.ics.uci.edu/ml/datasets.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets), and reformatted to work with Pyramid.
+
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
 | MNIST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mnist.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
 | letter  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/letter.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#letter)  |
 | Spam  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/spam.zip) |[UCI](https://archive.ics.uci.edu/ml/datasets/Spambase)  |
-
-
-# Sample Datasets
-These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multilabel.html), [UCI](https://archive.ics.uci.edu/ml/datasets.html), [Mulan] (http://mulan.sourceforge.net/datasets-mlc.html) and [Meka] (http://meka.sourceforge.net/#datasets), and reformatted to work with Pyramid.
 
 ## Regression datasets
 | Dataset  | Pyramid format | Data Source |
