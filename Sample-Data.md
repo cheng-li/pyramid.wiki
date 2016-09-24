@@ -28,6 +28,8 @@ Note that one should not confuse missing values with the feature value `0`. `0` 
 
 In Pyramid, some algorithms such as gradient boosted trees can automatically handle missing values while others cannot.
 
+### Meta Information
+
 All `config.txt` files must contain these three lines:
 ```
 numDataPoints=7077
