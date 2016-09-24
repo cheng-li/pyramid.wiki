@@ -9,7 +9,10 @@
 
 
 ## Regression datasets
-
+| Dataset  | Pyramid format | Data Source |
+| ------------- | ------------- |------------- |
+| Housing  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/housing.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#housing)  |
+| Abalone  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/abalone.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#abalone)  |
 
 
 ## Multi-label classification datasets
