@@ -3,13 +3,13 @@ Pyramid uses its own dataset format, which is quite close to the one used in LIB
 
 In Pyramid, each dataset is stored as a folder with two files in it, `feature_matrix.txt` and `config.txt`. `feature_matrix.txt` contains feature values and labels and `config.txt` contains meta information about the dataset such as number of data points and number of features.
 
-Each line in `feature_matrix.txt` represents a single instance. The line below shows a sample instance with a total of 4 features.
+Each line in `feature_matrix.txt` represents a single instance. The line below shows a sample instance.
 ```
 5 0:0.3 2:0.87
 ```
 The first number `5` is the label for this instance. For binary classification, labels are {0, 1}; for k-class multi-class classification, labels are {0, 1, 2, ..., k-1}. For regression, labels can be any numbers.
 
-The rest of the line are `feature index:feature value` pairs. The feature index starts from 0. Only non-zero feature values need to be provided. This sample instance has value 0.3 for the first feature and value 0.87 for the third feature. All are feature values will be assumed to be 0. This is equivalent to writing
+The rest of the line are `feature index:feature value` pairs. The feature index starts from 0. Only non-zero feature values need to be provided. This sample instance above has value 0.3 for the first feature and value 0.87 for the third feature. All other feature values will be assumed to be 0. Assuming it has a total of 4 features, this is equivalent to writing
 ```
 5 0:0.3 1:0 2:0.87 3:0
 ```
