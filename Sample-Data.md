@@ -38,6 +38,10 @@ missingValue=false
 ```
 Here `7077` and `49060` are the number of data points and number of features respectively. `missingValue=false` indicates that the dataset does not contain missing feature values. 
 
+For all classification (binary, multi-class or multi-label) datasets, we need another line to specify the number of classes:
+```
+numClasses=10
+```
  
 
 ## Binary and multi-class classification datasets
