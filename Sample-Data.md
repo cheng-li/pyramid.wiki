@@ -1,5 +1,5 @@
 # Data Format
-Pyramid uses its own dataset format, which is quite similar to the one used in LIBSVM. 
+Pyramid uses its own dataset format. This page describes how to prepare your own data to work with Pyramid. Some sample datasets are also listed.
 
 In Pyramid, each dataset is stored as a folder with two files in it, `feature_matrix.txt` and `config.txt`. `feature_matrix.txt` contains feature values and labels. `config.txt` contains meta information about the dataset such as number of data points and number of features.
 
