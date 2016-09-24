@@ -15,7 +15,7 @@ The rest of the line are `feature index:feature value` pairs. The feature index 
 ```
 In mulit-label datasets, each instance can have multiple labels, and we list all labels at the beginning of the line:
 ```
-0,5,6 0:0.3 1:0 2:0.87 3:0
+0,5,6 0:0.3 2:0.87
 ```
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
