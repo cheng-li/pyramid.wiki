@@ -65,4 +65,4 @@ pyramid.class=GBClassifier
 Some sample classification datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data). 
 
 ## Source Code
-The source code files related to gradient boosting classifier can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
+The source code files related to gradient boosting classifier can be found [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/GBClassifier.java) and [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/classification/lkboost).
