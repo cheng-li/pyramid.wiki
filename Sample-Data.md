@@ -7,7 +7,7 @@ Each line in `feature_matrix.txt` represents a single instance. The line below s
 ```
 5 0:0.3 2:0.87
 ```
-The first number `5` is the label for this instance. For binary classification, labels are {0, 1}; for k-class multi-class classification, labels are {0, 1, 2, ..., k-1}. For regression, labels can be any numbers.
+The first number `5` is the label for this instance. For binary classification, labels are in the range {0, 1}; for k-class multi-class or multi-label classification, labels are in the range {0, 1, 2, ..., k-1}. For regression, labels can be any numbers.
 
 The rest of the line are `feature index:feature value` pairs. The feature index starts from 0. Only non-zero feature values need to be provided. This sample instance above has value 0.3 for the first feature and value 0.87 for the third feature. All other feature values will be assumed to be 0. Assuming it has a total of 4 features, this is equivalent to writing
 ```
