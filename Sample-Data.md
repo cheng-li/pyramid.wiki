@@ -28,6 +28,9 @@ Here `7077` and `49060` are the number of data points and number of features res
 1 0:NaN 4:0.63 5:NaN 6:0.31 7:0.63 
 ```
 Note that one should not confuse missing values with the feature value `0`. `0` means the feature value is known to be 0 (e.g. the medical test result is negative for the patient) while a missing value means that the value is unknown (e.g. the medical test is not conducted for the patient).  
+
+In Pyramid, some algorithms (e.g. gradient boosted trees) can automatically handle missing values while others cannot. 
+
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
