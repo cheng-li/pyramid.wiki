@@ -2,6 +2,7 @@
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
 | MNIST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mnist.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
+| letter  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/letter.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#letter)  |
 | Spam  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/spam.zip) |[UCI](https://archive.ics.uci.edu/ml/datasets/Spambase)  |
 
 
