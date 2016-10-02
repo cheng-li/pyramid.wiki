@@ -8,7 +8,7 @@ This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides 
 
 
 ## Usage
-To run the gradient boosting regressor algorithm, please just type
+To run the gradient boosting classifier algorithm, please just type
 
 `./pyramid config/gb_classifier.properties`
 
