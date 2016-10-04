@@ -4,6 +4,6 @@ The default heap size (10G) in Pyramid may not be big enough if you have a large
 
 As a side note, if the dataset feature matrix contains many zeros, using the sparse matrix format can often reduce memory usage significantly.
 
-## How to the number of threads used?
+## How to control the number of threads used?
 
-By default, Pyramid performs multi-threading and uses all available cores. To manually specify the desired number of threads Pyramid uses, open the `pyramid` script with a text editor, and add ` -Djava.util.concurrent.ForkJoinPool.common.parallelism=N` to JAVA_OPTS, where `N` is the desired number of threads
+By default, Pyramid performs multi-threading and uses all available cores. To manually specify the number of threads Pyramid uses, open the `pyramid` script with a text editor, and add ` -Djava.util.concurrent.ForkJoinPool.common.parallelism=N` to JAVA_OPTS, where `N` is the desired number of threads.
