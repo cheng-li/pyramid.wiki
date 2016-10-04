@@ -1,5 +1,5 @@
-## How to increase the Java memory heap size (memory)?
+## How to increase the Java application heap size (memory)?
 
-The default heap size (10G) may not be enough if you have a large dataset with many instances or features. To increase the heap size, open the `pyramid` script with a text editor, and modify the numbers after `-Xms` and `-Xmx`. For example, if you want to start with 5G of memory and allocate up to 50G, you can set `-Xms5g -Xmx50g`.
+The default heap size (10G) in Pyramid may not be big enough if you have a large dataset with many instances or features. To increase the heap size, open the `pyramid` script with a text editor, and modify the numbers after `-Xms` and `-Xmx`. For example, if you want to start with 5G of memory and allocate up to 50G, you can set `-Xms5g -Xmx50g`.
 
 As a side note, if the dataset feature matrix contains many zeros, using the sparse matrix format can often reduce memory usage significantly.
