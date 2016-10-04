@@ -6,4 +6,4 @@ As a side note, if the dataset feature matrix contains many zeros, using the spa
 
 ## How to control the number of threads used?
 
-By default, Pyramid performs multi-threading and uses all available cores. To manually specify the number of threads Pyramid uses, open the `pyramid` script with a text editor, and add ` -Djava.util.concurrent.ForkJoinPool.common.parallelism=N` to JAVA_OPTS, where `N` is the desired number of threads.
+By default, Pyramid performs multi-threading and uses all available cores. To manually specify the number of threads Pyramid uses, open the `pyramid` script with a text editor, and add ` -Djava.util.concurrent.ForkJoinPool.common.parallelism=N` to `JAVA_OPTS`, where `N` is the desired number of threads.
