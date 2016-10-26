@@ -107,9 +107,13 @@ pyramid.class=App5
 ## Prediction Results
 The predictions made by the algorithm on training and test sets are written into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
 
-In `predictions.txt`, each line contains the predicted set for an instance together with the probability for the set.
+In `predictions.txt`, each line contains the predicted set for an instance together with the probability of the set. An example:
 
 `{4, 32}:0.5703314710396906`
+
+In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities (the threshold can be specified in the properties file) will not be displayed. An example:
+
+`4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
 
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
