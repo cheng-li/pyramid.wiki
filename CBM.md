@@ -104,6 +104,13 @@ report.labelProbThreshold=0.2
 # users do not need to modify this.
 pyramid.class=App5
 ```
+## Prediction Results
+The predictions made by the algorithm on training and test sets are written into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
+
+In `predictions.txt`, each line contains the predicted set for an instance together with the probability for the set.
+
+`{4, 32}:0.5703314710396906`
+
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
 
