@@ -111,7 +111,7 @@ In `predictions.txt`, each line contains the predicted set for an instance toget
 
 `{4, 32}:0.5703314710396906`
 
-In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities (the threshold can be specified in the properties file) will not be displayed. An example:
+In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
 
 `4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
 
