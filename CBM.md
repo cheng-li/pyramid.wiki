@@ -105,7 +105,7 @@ report.labelProbThreshold=0.2
 pyramid.class=App5
 ```
 ## Prediction Results
-The predictions made by the algorithm on training and test sets are written into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
+The predictions made by the algorithm on training and test sets are saved into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
 
 In `predictions.txt`, each line contains the predicted set for an instance together with the probability of the set. An example:
 
