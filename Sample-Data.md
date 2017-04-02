@@ -86,3 +86,8 @@ Note: many multi-label packages work with Arff format. Please use the Pyramid fo
 | SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/slashdot.zip)  |
 | OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/ohsumed.zip)  |
 
+### Known issues with a few datasets
+We find that some publicly available multi-label datasets have serious issues and therefore we do not recommend testing algorithms on them:
+
+** [Mulan](http://mulan.sourceforge.net/datasets-mlc.html) provides two different versions of tmc2007 dataset. The full version has 49,060 features. The shorter version is described as a simplified version of the full version with only the top 500 features. However, we found that the train-test split is not maintained properly in the shorter version: all test instances also appear in the training set! This makes testing meaningless.
+*
