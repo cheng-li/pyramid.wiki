@@ -89,5 +89,17 @@ Note: many multi-label packages work with Arff format. Please use the Pyramid fo
 ### Known issues with a few datasets
 We find that some publicly available multi-label datasets have serious issues and therefore we do not recommend testing algorithms on them:
 
-*  [Mulan](http://mulan.sourceforge.net/datasets-mlc.html) provides two different versions of tmc2007 dataset. The full version has 49,060 features. The shorter version is described as a simplified version of the full version with only the top 500 features. However, we found that the train-test split is not maintained properly in the shorter version: **all test instances also appear in the training set!** This makes testing meaningless. Therefore only the full version with 49,060 features should be used.
-*
+*  [Mulan](http://mulan.sourceforge.net/datasets-mlc.html) provides two different versions of tmc2007 dataset. The full version has 49,060 features. The shorter version is described as a simplified version of the full version with only the top 500 features. However, we find that the train-test split is not maintained properly in the shorter version: **all test instances also appear in the training set!** This makes testing meaningless. Therefore only the full version with 49,060 features should be used.
+* [Meka](http://meka.sourceforge.net/#datasets) provides an IMDB dataset where the task is to assign multiple genres to a movie description. The dataset is curated based on some source data released by [IMDB](http://www.imdb.com/interfaces#plain). However, we find that the Meka dataset did not process the source data correctly -- there are many mismatches between movie descriptions and genres:
+
+    doc0: title and labels are from  _O Fantasma da _pera_ (1991) but the body is from The Clone (2001–2002)
+
+    doc2: title and labels are from _Easy to Assemble_ (2008) but the body is from Easy Money (TV Series) 
+
+    doc3: title and labels are from Jeffery & Cole Casserole but the body is from Jeeves and Wooster
+
+    doc4: title and labels are from  Jennifer Slept Here (1983–1984)  but the body is from  Jennie: Lady Randolph Churchill (1974) 
+
+    ...
+
+    Therefore we believe this dataset cannot be used to produce reliable results until these many mismatches are fixed.
