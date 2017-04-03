@@ -73,18 +73,18 @@ Note: many multi-label packages work with Arff format. Please use the Pyramid fo
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
-| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/scene.zip)  |
-| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/rcv1subset_topics_1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/rcv1.zip)  |
-| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/tmc2007.zip)  |
-| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/mediamill.zip)  |
-| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/nuswide.zip)  |
-| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/yeast.zip)  |
-| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/emotions.zip)  |
-| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/medical.zip)  |
-| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/enron.zip)  |
-| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/bibtex.zip)  |
-| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/slashdot.zip)  |
-| OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/arff/ohsumed.zip)  |
+| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/scene.zip)  |
+| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/rcv1subset_topics_1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/rcv1subset_topics_1.zip)  |
+| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/tmc2007.zip)  |
+| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/mediamill.zip)  |
+| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/nuswide.zip)  |
+| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/yeast.zip)  |
+| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/emotions.zip)  |
+| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/medical.zip)  |
+| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/enron.zip)  |
+| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/bibtex.zip)  |
+| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/slashdot.zip)  |
+| OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/ohsumed.zip)  |
 
 ### Known issues with some public multi-label datasets
 We find that some publicly available multi-label datasets have serious issues and therefore we do not recommend testing algorithms on them:
