@@ -77,7 +77,7 @@ train-test split: the training set is used for training; the test set is used fo
 
 train-valid-test split: the test data is the same as above; the rest of the data if further divided in to 80% training data (for model training) and 20% validation data (for hyper parameter tuning). 
 
-Datasets in Pyramid format and Arff format have exactly the same splits.
+Datasets in Pyramid format and Arff format have exactly the same splits and are comparable.
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
