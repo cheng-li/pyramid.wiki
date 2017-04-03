@@ -86,7 +86,7 @@ Note: many multi-label packages work with Arff format. Please use the Pyramid fo
 | SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/slashdot.zip)  |
 | OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/ohsumed.zip)  |
 | WISE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/wise.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/wise.zip)  |
-| ALL DATASETS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff.zip)  |
+| **ALL DATASETS**  | [download all](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid.zip) |[download all](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff.zip)  |
 ### Known issues with some public multi-label datasets
 We find that some publicly available multi-label datasets have serious issues and therefore we do not recommend testing algorithms on them:
 
