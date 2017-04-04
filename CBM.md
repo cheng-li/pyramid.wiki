@@ -182,7 +182,7 @@ Sometimes the default hyper parameters do not work well and picking the right hy
 The program currently supports three different prediction methods designed for different evaluation metrics. The predictor designed for instance set accuracy outputs the joint mode. The predictor designed for instance Hamming loss outputs the marginal modes. The predictor designed for instance F1 runs the GFM algorithm. Once the model is trained, the program shows all different predictions made by different prediction methods.
 
 ### A sample output
-
+```
 ============================================================
 Start training with given hyper parameters:
 train.numComponents = 50
@@ -284,6 +284,7 @@ The following labels do not actually appear in the training set and therefore ca
 49, 80
 
 ============================================================
+```
 ## Prediction Results
 
 
