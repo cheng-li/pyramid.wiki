@@ -176,7 +176,7 @@ First make sure the input and output paths are set correctly on your computer. T
 `tune=false`, `train.useTunedHyperParameters=false` and the program with start training with provided hyper parameters.
 
 ### Tuning hyper parameters
-Sometimes the default hyper parameters do not work well and picking the right hyper parameters by hand can be tricky. The program provides a simple tuning function that selects the best hyper parameters based on a validation set. Users specify some candidate hyper parameter values and grid search will be performed to pick the best combination. Users can also specify in `tune.targetMetric` the evaluation metric you wish to monitor and optimize during tuning. If you set `tune=true`, `tune=true`,`train.useTunedHyperParameters=true`, the program will first tune hyper parameters and then train the model using the tuned hyper parameters.
+Sometimes the default hyper parameters do not work well and picking the right hyper parameters by hand can be tricky. The program provides a simple tuning function that selects the best hyper parameters based on a validation set. You specify some candidate hyper parameter values and grid search will be performed to pick the best combination. You can also specify in `tune.targetMetric` the evaluation metric you wish to monitor and optimize during tuning. If you set `tune=true`, `tune=true`,`train.useTunedHyperParameters=true`, the program will first tune hyper parameters and then train the model using the tuned hyper parameters.
 
 ### Making predictions
 ## Prediction Results
