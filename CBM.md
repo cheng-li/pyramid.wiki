@@ -181,6 +181,109 @@ Sometimes the default hyper parameters do not work well and picking the right hy
 ### Making predictions
 The program currently supports three different prediction methods designed for different evaluation metrics. The predictor designed for instance set accuracy outputs the joint mode. The predictor designed for instance Hamming loss outputs the marginal modes. The predictor designed for instance F1 runs the GFM algorithm. Once the model is trained, the program shows all different predictions made by different prediction methods.
 
+### A sample output
+
+============================================================
+Start training with given hyper parameters:
+train.numComponents = 50
+train.variance = 1000000.0
+train.iterations = 4
+The following labels do not actually appear in the training set and therefore cannot be learned:
+49, 80
+Initializing the model
+Initialization done
+Training progress: iteration 1
+Training progress: iteration 2
+Training progress: iteration 3
+Training progress: iteration 4
+training done!
+time spent on training = 00:02:23.727
+============================================================
+============================================================
+
+Making predictions on test set with 3 different predictors designed for different metrics:
+============================================================
+Making predictions on test set with the instance set accuracy optimal predictor
+test performance with the instance set accuracy optimal predictor
+instance subset accuracy = 0.508
+instance Jaccard index = 0.6989015392015393
+instance Hamming loss = 0.013831715210355986
+instance F1 = 0.7621211122211122
+instance precision = 0.8757944444444444
+instance recall = 0.7204558441558443
+label Jaccard Index = 0.2954647911256216
+label Hamming loss = 0.013831715210355987
+label F1 = 0.3822376704529904
+label precision = 0.8819752963932935
+label recall = 0.32834792787036293
+label binary accuracy = 0.986168284789644
+micro Jaccard index = 0.6053919305696611
+micro Hamming loss = 0.013831715210355987
+micro F1 = 0.7541982976765585
+micro precision = 0.8679020516214427
+micro recall = 0.6668361639377606
+
+test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/performance.txt
+predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/predictions.txt
+============================================================
+============================================================
+Making predictions on test set with the instance F1 optimal predictor
+test performance with the instance F1 optimal predictor
+instance subset accuracy = 0.49066666666666664
+instance Jaccard index = 0.7033159812409813
+instance Hamming loss = 0.013851132686084143
+instance F1 = 0.772924703401174
+instance precision = 0.8752136243386244
+instance recall = 0.7420151034151035
+label Jaccard Index = 0.30172198243690485
+label Hamming loss = 0.013851132686084143
+label F1 = 0.38700889193630666
+label precision = 0.8734918849908546
+label recall = 0.33867534145184996
+label binary accuracy = 0.9861488673139159
+micro Jaccard index = 0.6129848991771408
+micro Hamming loss = 0.013851132686084143
+micro F1 = 0.7600627873079943
+micro precision = 0.84684572142411
+micro recall = 0.6894132004474728
+
+test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/performance.txt
+predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/predictions.txt
+============================================================
+============================================================
+Making predictions on test set with the instance Hamming loss optimal predictor
+test performance with the instance Hamming loss optimal predictor
+instance subset accuracy = 0.4796666666666667
+instance Jaccard index = 0.6762231962481963
+instance Hamming loss = 0.013702265372168284
+instance F1 = 0.7440266122766123
+instance precision = 0.912088888888889
+instance recall = 0.6916943362193361
+label Jaccard Index = 0.2694270585793947
+label Hamming loss = 0.013702265372168284
+label F1 = 0.3517744069219298
+label precision = 0.9061049043893004
+label recall = 0.2881241094127153
+label binary accuracy = 0.9862977346278318
+micro Jaccard index = 0.5951037582480635
+micro Hamming loss = 0.013702265372168284
+micro F1 = 0.7461630695443646
+micro precision = 0.9088651964363955
+micro recall = 0.632868910810536
+
+test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/performance.txt
+predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/predictions.txt
+============================================================
+============================================================
+computing other predictor-independent metrics
+individual label probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/label_probabilities.txt
+individual log likelihood of the test ground truth label set is written to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/ground_truth_log_likelihood.txt
+average log likelihood of the test ground truth label sets = -5.544011533867053
+This is computed by ignoring test instances with new labels unobserved during training
+The following labels do not actually appear in the training set and therefore cannot be learned:
+49, 80
+
+============================================================
 ## Prediction Results
 
 
