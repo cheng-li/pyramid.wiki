@@ -121,7 +121,12 @@ In `label_probabilities.txt`, each lines contains all individual (marginal) labe
 `4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
 
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
-This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
+This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
+
+Coming soon.
+
+## CBM with gradient boosting base learners
+Gradient boosting learners are more powerful than logistic regression learners and handles non linearity better. CBM with gradient boosting learners is well suited for complex multi-label classification tasks that require non-linear mappings. 
 
 Coming soon.
 
