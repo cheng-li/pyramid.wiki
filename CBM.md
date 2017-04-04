@@ -20,7 +20,7 @@ To run the CBM algorithm, please just type
 
 where the `cbm_lr.properties` file (can be found in the config folder of the package) specifies all the algorithm parameters, as explained below.
 
-## Program Properties
+### Program Properties
 
 The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. The same file can also be found in the `config` folder associated with the code release. You can modify this file to set up the the correct dataset paths on your computer and experiment with different model parameters.
 
@@ -171,6 +171,9 @@ report.labelProbThreshold=0.2
 pyramid.class=CBMLR
 
 ```
+### Training the model
+
+### Making predictions
 ## Prediction Results
 The predictions made by the algorithm on training and test sets are saved into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
 
@@ -181,6 +184,9 @@ In `predictions.txt`, each line contains the predicted set for an instance toget
 In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
 
 `4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
+### Tuning hyper parameters
+
+
 
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
