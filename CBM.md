@@ -16,98 +16,164 @@ This is the fastest version. L2 regularized logistic regressions are trained by 
 ## Usage
 To run the CBM algorithm, please just type
 
-`./pyramid config/cbm.properties`
+`./pyramid config/cbm_lr.properties`
 
-where the `cbm.properties` file specifies all the algorithm parameters, as explained below.
+where the `cbm_lr.properties` file specifies all the algorithm parameters, as explained below.
 
 ## Program Properties
 
 The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. The same file can also be found in the `config` folder associated with the code release. You can modify this file to set up the the correct dataset paths on your computer and experiment with different model parameters.
 
 ```
-# path to input train data
-input.trainData=/Users/chengli/Datasets/scene/data_sets/train
+############## input and output ###############
 
-# path to input test data
-input.testData=/Users/chengli/Datasets/scene/data_sets/test
+# Full path to input train dataset
+input.trainData=/scratch/li.che/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/train
 
-# matrix format; can be dense, sparse_random or sparse_sequential
-# use sparse format for text data with large number of sparse features to save memory
-# use dense or sparse_random for boosting
-# use dense or sparse_sequential for logistic regression
-input.matrixType=dense
+# Full path to input validation dataset, if available
+# Used for hyper parameter tuning and early stopping
+# If no additional validation set is available, leave it as blank, 
+# and random 20% of the training data will be used as the validation set. 
+input.validData=
 
-# folder for the program output
-output=/Users/chengli/tmp/out
+# Full path to input test dataset
+input.testData=/scratch/li.che/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/test
 
-# train the model on the training set
+# Directory for the program output
+output.dir=/scratch/li.che/out/cbm_lr/rcv1
+
+# Whether to show detailed debugging information
+output.verbose=false
+
+################# functions #####################
+
+# Perform hyper parameter tuning before training
+# If external validation data is given, the model is trained on the full training data
+# and tuned on the given validation data; otherwise, the model is trained on 80% of the training data,
+# and tuned on the rest 20% of the training data.
+tune=false
+
+# Train the model on all the available data (excluding test data), using tuned or user specified hyper parameters
+# If the external validation data is also given, the model is trained on training data + validation data
 train=true
 
-# test the model on the test set
+# Load back trained model, make predictions on the test set, and evaluate test performance.
+# The program shows several different predictions designed to optimize different evaluation metrics.
 test=true
 
-# number of components in the CBM
-mixture.numComponents=20
+######### prediction method ########
 
-# type of the multi-class classifier in CBM; supported type: lr (for Logistic Regression) or boost (for Gradient Boosting)
-mixture.multiClassClassifierType=lr
-
-# type of the binary classifier in CBM; supported type: lr or boost
-mixture.binaryClassifierType=lr
-
-# whether to start training CBM from an existing model, if such model exists in the output folder
-# true, or false, or auto
-# false = alway start from scratch
-# true = first load back an existing model, and then continue training
-# auto = detect whether there is an existing model in the output folder, if yes, load it back and keep training; if not, start from scratch
-train.warmStart=false
-
-# whether to initialize CBM with BM; if true, 10 BM models with be trained and the best one will be kept as the initialization of CBM
-train.initialize=true
-
-########## EM ###########
-# number of EM iterations
-# running all the way until convergence may overfit the training data
-# sometimes early stopping can improve the test performance
-em.numIterations=10
-
-####### logistic regression #####
-# Gaussian prior variance for LR weights. Small values indicate strong regularizations
-lr.multiClassVariance=1.0
-lr.binaryVariance=1.0
-
-############# boosting #########
-# how many boosting iterations to run (i.e., number of trees to add) in each M step of the EM loop
-boost.numIterationsBinary=20
-boost.numIterationsMultiClass=20
-
-# number of leaves in the regression tree
-boost.numLeavesBinary=5
-boost.numLeavesMultiClass=5
-
-# shrinkage of boosting
-boost.shrinkageBinary=0.1
-boost.shrinkageMultiClass=0.1
-
-######### prediction ########
-
-# whether to allow empty subset to be predicted; 
+# Whether to allow empty subset to be predicted; 
 # true = allow empty prediction
 # false = do not allow empty prediction
 # auto = allow empty prediction only if the training set contains empty label sets
 predict.allowEmpty=auto
 
-# to achieve optimal prediction under which target measure 
-# subsetAccuracy or instanceFMeasure
-predict.target=subsetAccuracy
+# The threshold for skipping components with small contributions
+# This is designed to speed up prediction
+predict.piThreshold=0.001
 
-# when generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
+
+######### tune #########
+# Hyper parameter tuning uses the validation set to decide logistic regression regularization variance, 
+# number of CBM components and number of EM training iterations.
+# Users can specify candidate values for variance and components.
+# The optimal EM training iterations will be determined automatically by monitoring the validation performance.
+# The metric monitored is specified in predict.targetMetric.
+
+# To achieve optimal prediction under which target evaluation metric? 
+# Currently supported metrics: instance_set_accuracy, instance_f1 and instance_hamming_loss.
+# Generally speaking no single model is well suited for all evaluation metrics.
+# Optimizing different metrics require different prediction methods and hyper parameters.
+# The program automatically chooses the optimal prediction method designed for each metric.
+# The predictor designed for instance set accuracy outputs the joint mode.
+# The predictor designed for instance Hamming loss outputs the marginal modes.
+# The predictor designed for instance F1 runs the GFM algorithm.
+# The metric specified here will serve as the main metric for selecting the best model during hyper parameter tuning
+# Once the model is trained, the program shows all different predictions made by different prediction methods
+tune.targetMetric=instance_set_accuracy
+
+# What values to try for logistic regression Gaussian prior variance (for L2 regularization)
+# Small values indicate strong regularizations
+# The variance can greatly affect the performance and thus requires careful tuning
+tune.variance.candidates=0.1,1,1000,1000000
+
+# What values to try for number of CBM components
+# The default value 50 usually gives good performance
+# To reduce turning time, users can just set tune.numComponents.candidates=50
+tune.numComponents.candidates=1,20,50,100
+
+
+# Evaluate the metric on the validation set every k iterations
+# Frequent evaluation may slow down training
+# Use a small value (e.g. 1) if we expect the training to take just a few iterations (e.g. 20)
+# Use a big value (e.g. 10) if we expect the training to take many iterations (e.g. 200)
+tune.monitorInterval=1
+
+# the model training will never stop before it reaches this minimum number of iterations
+tune.earlyStop.minIterations=5
+
+# If the validation metric does not improve after k successive evaluations, the training will stop
+# for example, if tune.monitorInterval=5 and tune.earlyStop.patience=2, trains stops if no improvement in 10 iterations
+# Using a patient value too small make cause the training to stop too early
+# Using a patient value too big make increase the tuning time
+tune.earlyStop.patience=10
+
+
+######### train #################
+# Whether to use optimal hyper parameter value found by tuning
+# These hyper parameters include: train.iterations, train.variance, and train.numComponents
+
+# if true, users do not need to specify these values
+# if false or if no tuning has be performed, users need to provide a value for each of them 
+train.useTunedHyperParameters=false
+
+# Number of EM training iterations
+train.iterations=4
+
+# Logistic regression Gaussian prior variance (for L2 regularization)
+# The variance can greatly affect the performance and thus requires careful tuning
+# The default value 1 may not be optimal
+train.variance=1000000
+
+# Number of CBM components
+# The default value 50 usually gives good performance
+train.numComponents=50
+
+
+# The parameters below usually do not affect the performance much
+# Users can use default values
+
+# number of LBFGS parameter updates for LR in each M step
+# The default value 10 is good most of the time
+# If the train.iterations found by hyper parameter tuning is 1 or 2, each M step is probably doing too much work and the training overfits too quickly. In this case, we can decrease train.updatesPerIteration
+train.updatesPerIteration=10
+
+# In each component, skip instances with small memberships values (gammas)
+# This is designed to speed up training
+train.skipDataThreshold=0.00001
+
+# Skip training a classifier for a label in a component if that label almost never appears or almost always appears in that component. 
+# A constant output (the prior probability) will be used in this case.
+# This is designed to speed up training
+train.skipLabelThreshold=0.00001
+# Smooth the probability of a non-existent label in a component with the its overall probability in the dataset
+# This is designed to avoid zero probabilities
+train.smoothStrength=0.0001
+
+######## test ##############
+# When generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
 
+
+
+
+
 # the internal Java class name for this application. 
 # users do not need to modify this.
-pyramid.class=App5
+pyramid.class=CBMLR
+
 ```
 ## Prediction Results
 The predictions made by the algorithm on training and test sets are saved into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
@@ -126,7 +192,7 @@ This version uses both L1 penalty and L2 penalty to regularize logistic regressi
 Coming soon.
 
 ## CBM with gradient boosting base learners
-Gradient boosting learners are more powerful than logistic regression learners and handles non linearity better. CBM with gradient boosting learners is well suited for complex multi-label classification tasks that require non-linear mappings. 
+Gradient boosting learners are more powerful than logistic regression learners and handles non-linearity better. CBM with gradient boosting learners is well suited for complex multi-label classification tasks that require non-linear mappings. 
 
 Coming soon.
 
