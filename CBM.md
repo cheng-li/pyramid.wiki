@@ -13,12 +13,12 @@ We release 3 versions of CBM implementation with different base learners: L2 reg
 ## CBM with L2 regularized logistic regression base learners
 This is the fastest version. L2 regularized logistic regressions are trained by L-BFGS. 
 
-## Usage
+### Usage
 To run the CBM algorithm, please just type
 
 `./pyramid config/cbm_lr.properties`
 
-where the `cbm_lr.properties` file specifies all the algorithm parameters, as explained below.
+where the `cbm_lr.properties` file (can be found in the config folder of the package) specifies all the algorithm parameters, as explained below.
 
 ## Program Properties
 
@@ -165,10 +165,6 @@ train.smoothStrength=0.0001
 # When generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
-
-
-
-
 
 # the internal Java class name for this application. 
 # users do not need to modify this.
