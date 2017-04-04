@@ -172,7 +172,7 @@ pyramid.class=CBMLR
 
 ```
 ### Training the model
-First modify the paths to the input datasets. The training set is mandatory; the validation set is optional; and the test set does not need to be provided at training time. The training algorithm relies on a few hyper parameters (those parameters with the `train` prefix). If you know how to choose the proper hyper parameters values, you can set 
+First make sure the input and output paths are set correctly on your computer. The training set is mandatory; the validation set is optional; and the test set does not need to be provided at training time. The training algorithm relies on a few hyper parameters (those parameters with the `train` prefix). If you know how to choose the proper hyper parameters values, you can set 
 `tune=false`, `train.useTunedHyperParameters=false` and the program with start training with provided hyper parameters.
 
 ### Making predictions
