@@ -18,7 +18,7 @@ To run the CBM algorithm, please just type
 
 `./pyramid config/cbm_lr.properties`
 
-where the `cbm_lr.properties` file (can be found in the config folder of the package) specifies all the algorithm parameters, as explained below.
+where the `cbm_lr.properties` file (can be found in the `config` folder of the package) specifies all the algorithm parameters, as explained below.
 
 ### Program Properties
 
