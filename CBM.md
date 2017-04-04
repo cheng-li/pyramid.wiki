@@ -172,8 +172,11 @@ pyramid.class=CBMLR
 
 ```
 ### Training the model
-First make sure the input and output paths are set correctly on your computer. The training set is mandatory; the validation set is optional; and the test set does not need to be provided at training time. The training algorithm relies on a few hyper parameters (those parameters with the `train` prefix). If you know how to choose the proper hyper parameters values, you can set 
+First make sure the input and output paths are set correctly on your computer. The training set is mandatory; the validation set is optional; and the test set does not need to be provided at training time. The training algorithm relies on a few hyper parameters (those parameters with the `train` prefix). If you know how to choose the proper hyper parameter values, you can set 
 `tune=false`, `train.useTunedHyperParameters=false` and the program with start training with provided hyper parameters.
+
+### Tuning hyper parameters
+Sometimes the default hyper parameters do not work well and picking the right hyper parameters by hand can be tricky. The program provides a simple tuning function that selects the best hyper parameters based on a validation set. Users specify some candidate hyper parameter values and grid search will be performed to pick the best combination. Users can also specify in `tune.targetMetric` the evaluation metric you wish to monitor and optimize during tuning. If you set `tune=true`, `tune=true`,`train.useTunedHyperParameters=true`, the program will first tune hyper parameters and then train the model using the tuned hyper parameters.
 
 ### Making predictions
 ## Prediction Results
@@ -186,7 +189,7 @@ In `predictions.txt`, each line contains the predicted set for an instance toget
 In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
 
 `4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
-### Tuning hyper parameters
+
 
 
 
