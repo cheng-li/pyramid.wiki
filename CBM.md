@@ -179,8 +179,10 @@ First make sure the input and output paths are set correctly on your computer. T
 Sometimes the default hyper parameters do not work well and picking the right hyper parameters by hand can be tricky. The program provides a simple tuning function that selects the best hyper parameters based on a validation set. You specify some candidate hyper parameter values and grid search will be performed to pick the best combination. You can also specify in `tune.targetMetric` the evaluation metric you wish to monitor and optimize during tuning. If you set `tune=true`, `tune=true`,`train.useTunedHyperParameters=true`, the program will first tune hyper parameters and then train the model using the tuned hyper parameters.
 
 ### Making predictions
+The program currently supports three different prediction methods designed for different evaluation metrics. The predictor designed for instance set accuracy outputs the joint mode. The predictor designed for instance Hamming loss outputs the marginal modes. The predictor designed for instance F1 runs the GFM algorithm. Once the model is trained, the program shows all different predictions made by different prediction methods.
+
 ## Prediction Results
-The predictions made by the algorithm on training and test sets are saved into the folders `reports/train` and `reports/test` respectively. Inside each folder, there are two files:
+
 
 In `predictions.txt`, each line contains the predicted set for an instance together with the probability of the set. An example:
 
