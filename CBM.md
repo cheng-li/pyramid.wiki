@@ -10,6 +10,9 @@ CBM is designed to capture label dependencies and provide accurate predictions f
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
 
+## CBM with L2 regularized logistic regression base learners
+This is the fastest version. L2 regularized logistic regressions are trained by L-BFGS. 
+
 ## Usage
 To run the CBM algorithm, please just type
 
@@ -116,6 +119,11 @@ In `predictions.txt`, each line contains the predicted set for an instance toget
 In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
 
 `4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
+
+## CBM with elasticnet (L1+L2) regularized logistic regression base learners
+This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
+
+Coming soon.
 
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
