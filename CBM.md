@@ -181,7 +181,18 @@ Sometimes the default hyper parameters do not work well and picking the right hy
 ### Making predictions
 The program currently supports three different prediction methods designed for different evaluation metrics. The predictor designed for instance set accuracy outputs the joint mode. The predictor designed for instance Hamming loss outputs the marginal modes. The predictor designed for instance F1 runs the GFM algorithm. Once the model is trained, the program shows all different predictions made by different prediction methods.
 
+
+In `predictions.txt`, each line contains the predicted set for an instance together with the probability of the set. An example:
+
+`{4, 32}:0.5703314710396906`
+
+In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
+
+`4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
+
+
 ### A sample output
+Running the code using the sample properties file and the RCV1 dataset, you will get some output that looks like:
 ```
 ============================================================
 Start training with given hyper parameters:
@@ -285,18 +296,6 @@ The following labels do not actually appear in the training set and therefore ca
 
 ============================================================
 ```
-## Prediction Results
-
-
-In `predictions.txt`, each line contains the predicted set for an instance together with the probability of the set. An example:
-
-`{4, 32}:0.5703314710396906`
-
-In `label_probabilities.txt`, each lines contains all individual (marginal) label probabilities for an instance. Labels are sorted by probabilities in decreasing order. Since there are usually a large number of label candidates, to improve readability, labels with low probabilities are not displayed (the threshold can be specified in the properties file). An example:
-
-`4:0.6144574339227634, 32:0.5964267467053088, 31:0.3740235851502197`
-
-
 
 
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
