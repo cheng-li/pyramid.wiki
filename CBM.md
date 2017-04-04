@@ -191,7 +191,7 @@ In `label_probabilities.txt`, each lines contains all individual (marginal) labe
 
 
 ### A sample output
-Running the code using the sample properties file and the RCV1 dataset, you will get some output that looks like:
+Running the code using the sample properties file and the [RCV1 dataset](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets), you will get some output that looks like:
 ```
 ============================================================
 Start training with given hyper parameters:
