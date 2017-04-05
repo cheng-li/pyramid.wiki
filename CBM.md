@@ -315,7 +315,7 @@ The sample multi-label datasets used in the CBM paper together with some other c
 ## Source Code
 The source code files related to CBM can be found [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/CBMLR.java) and [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/cbm).
 
-## Referneces
+## References
 To cite CBM algorithm, please use the following bibtex entry
 
 @inproceedings{li2016conditional,  
