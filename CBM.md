@@ -10,7 +10,7 @@ CBM is designed to provide accurate predictions for multi-label classification p
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
 
-CBM can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
+CBM currently can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
 
 ## CBM with L2 regularized logistic regression base learners
 This is the fastest version. L2 regularized logistic regressions are trained by L-BFGS. 
