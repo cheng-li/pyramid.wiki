@@ -328,11 +328,11 @@ To cite CBM algorithm, please use the following bibtex entry
 The GFM algorithm for F1 maximization is described in
 
 @article{waegeman2014bayes,
-  title={On the bayes-optimality of F-measure maximizers.},
-  author={Waegeman, Willem and Dembczynski, Krzysztof and Jachnik, Arkadiusz and Cheng, Weiwei and H{\"u}llermeier, Eyke},
-  journal={Journal of Machine Learning Research},
-  volume={15},
-  number={1},
+  title={On the bayes-optimality of F-measure maximizers.},    
+  author={Waegeman, Willem and Dembczynski, Krzysztof and Jachnik, Arkadiusz and Cheng, Weiwei and H{\"u}llermeier, Eyke},    
+  journal={Journal of Machine Learning Research},    
+  volume={15},    
+  number={1},    
   pages={3333--3388},
   year={2014}
 }
