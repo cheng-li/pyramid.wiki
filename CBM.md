@@ -6,9 +6,11 @@ Pyramid implements the "Conditional Bernoulli Mixtures (CBM)" algorithm describe
 Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.  
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
-CBM is designed to capture label dependencies and provide accurate predictions for multi-label classification problems. It reduces multi-label classification to multi-class and binary classifications and uses existing multi-class and binary classifiers as base learners.
+CBM is designed to provide accurate predictions for multi-label classification problems by capturing label dependencies. It reduces multi-label classification to multi-class and binary classifications and uses existing multi-class and binary classifiers as base learners.
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
+
+CBM can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
 
 ## CBM with L2 regularized logistic regression base learners
 This is the fastest version. L2 regularized logistic regressions are trained by L-BFGS. 
