@@ -10,7 +10,7 @@ CBM is designed to provide accurate predictions for multi-label classification p
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
 
-The model training procedure heavily exploits the sparsity in the feature matrix and label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets and allows CBM to use a large number of components to deliver a powerful representation.
+The recently developed model training procedure exploits the sparsity in the feature matrix and label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets and allows CBM to use a large number of components to deliver a powerful representation. By exploiting sparsity, the training time does not grow linearly with the number of mixture components (the original paper reported a linear growth of complexity). In fact, speed up can be achieved by using a large number of components. On the RCV1-2K dataset (containing 47,236 features, 2,456 labels and 623,847 instances), training a CBM model with 50 components is 3X faster than training a CBM model with 1 component (which has one independent binary classifier for each label). 
 
 CBM currently can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
 
