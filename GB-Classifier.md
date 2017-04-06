@@ -6,6 +6,7 @@ In the literature, this algorithm has several names: gradient boosting (GB), gra
 
 This [tutorial](http://www.chengli.io/tutorials/gradient_boosting.pdf) provides a gentle introduction to gradient boosting.
 
+For datasets where each instance has multiple matched classes/tags, gradient boosting can also be extended to perform multi-label classification through the [CBM reduction method](https://github.com/cheng-li/pyramid/wiki/CBM). 
 
 ## Usage
 To run the gradient boosting classifier algorithm, please just type
