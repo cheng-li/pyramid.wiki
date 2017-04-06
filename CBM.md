@@ -10,7 +10,7 @@ CBM is designed to provide accurate predictions for multi-label classification p
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
 
-The model training procedure heavily exploits the sparsity in the feature matrix and in the label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets and allows CBM to use a large number of components to deliver a powerful representation.
+The model training procedure heavily exploits the sparsity in the feature matrix and label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets and allows CBM to use a large number of components to deliver a powerful representation.
 
 CBM currently can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
 
