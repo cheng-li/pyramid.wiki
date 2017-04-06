@@ -6,12 +6,15 @@ Pyramid implements the "Conditional Bernoulli Mixtures (CBM)" algorithm describe
 Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.  
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
+### Model Architecture
 CBM is designed to provide accurate predictions for multi-label classification problems by capturing label dependencies. It reduces multi-label classification to multi-class and binary classifications and uses existing multi-class and binary classifiers as base learners.
 
 We release 3 versions of CBM implementation with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and gradient boosting.
 
-The recently developed model training procedure exploits the sparsity in the feature matrix and label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets and allows CBM to use a large number of components to deliver a powerful representation. By exploiting sparsity, the training time does not grow linearly with the number of mixture components (the original paper reported a linear growth of complexity). In fact, speed up can be achieved by using a large number of components. On the RCV1-2K dataset (containing 47,236 features, 2,456 labels and 623,847 instances), training a CBM model with 50 components is 3X faster than training a CBM model with 1 component (which has one independent binary classifier for each label). 
+### Training
+The recently developed model training procedure exploits the sparsity in the feature matrix, the label matrix, as well as the sparsity in the CBM structure. This allows the training to scale to large datasets with many features and labels, and also allows CBM to use a large number of components to increase the modeling power. The original algorithm described in the ICML paper did not exploit the sparsity in CBM structure and thus had a complexity linear in number of components. Now by exploiting structural sparsity, the computational cost no longer grows linearly with the number of mixture components. In fact, using using a large number of components increase the sparsity and can even speed up the overall training. On the [RCV1-2K dataset](https://manikvarma.github.io/downloads/XC/XMLRepository.html) (containing 47,236 features, 2,456 labels and 623,847 instances), training a CBM model with 50 components is 3X faster than training a CBM model with 1 component (which has one independent binary classifier for each label). 
 
+### Prediction
 CBM currently can work with three different prediction methods designed for different evaluation metrics: it outputs the joint mode to optimize instance set accuracy; it outputs the marginal modes to optimize the instance Hamming loss; and it runs the GFM algorithm to optimize instance F1.
 
 ## CBM with L2 regularized logistic regression base learners
