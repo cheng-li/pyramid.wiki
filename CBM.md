@@ -307,6 +307,8 @@ Roughly tuned hyper parameters (tuned to maximize validation instance set accura
 
 SCENE: [scene.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.properties), [scene.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.log)
 
+RCV1: [rcv1.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.properties), [rcv1.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.log)
+
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
 
