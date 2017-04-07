@@ -302,7 +302,7 @@ The following labels do not actually appear in the training set and therefore ca
 
 ============================================================
 ```
-## Sample Hyper Parameters
+### Sample Hyper Parameters
 Roughly tuned hyper parameters (tuned to maximize validation instance set accuracy) are also available for a few datasets. These can be used to reproduce the results in our ICML paper.
 
 SCENE: [scene.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.properties), [scene.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.log)
