@@ -309,6 +309,8 @@ SCENE: [scene.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/i
 
 RCV1: [rcv1.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.properties), [rcv1.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.log)
 
+TMC: [tmc.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/tmc.properties), [tmc.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/tmc.log)
+
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
 
