@@ -302,7 +302,10 @@ The following labels do not actually appear in the training set and therefore ca
 
 ============================================================
 ```
+## Sample Hyper Parameters
+Roughly tuned hyper parameters (tuned to maximize validation instance set accuracy) are also available for a few datasets. These can be used to reproduce the results in our ICML paper.
 
+SCENE: [scene.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.properties), [scene.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.log)
 
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. The training takes longer time than the version with L2 regularized logistic regression base learners.
@@ -317,10 +320,7 @@ Coming soon.
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
 
-## Hyper Parameters
-Roughly tuned hyper parameters (tuned to maximize validation instance set accuracy) are also available for a few datasets. These can be used to reproduce the results in our ICML paper.
 
-SCENE: [scene.properties](hhttps://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.properties), [scene.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.log)
 
 ## Source Code
 The source code files related to CBM can be found [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/CBMLR.java) and [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/cbm).
