@@ -61,3 +61,5 @@ These two files are taken from the public [Youtube 8M dataset](https://research.
 
 [All 100 clusters produced by Bernoulli Mixtures](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters.zip)
 
+## Beyond Clustering
+Bernoulli mixture model performs clustering by building a mixture density estimation p(Y) where Y is a multi-label vector.  The clustering is done purely on the label space without looking at the instance features (e.g. image features). Sometimes one is also interested in classification and wish to build a conditional density estimation p(Y|x), where x is a feature vector. One can predict the set of relevant labels for an instance x by picking the Y with the highest probability in p(Y|x). 
