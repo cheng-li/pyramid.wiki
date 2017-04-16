@@ -52,3 +52,7 @@ numIterations=50
 # users do not need to modify this.
 pyramid.class=ClusterLabels
 ```
+## Sample Data
+[Youtube labels](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/labels.csv)
+[Youtube label names](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/label_names.csv)
+[All 100 clusters produced by BM](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters.zip)
