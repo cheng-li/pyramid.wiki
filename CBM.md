@@ -492,10 +492,6 @@ train.smoothStrength=0.0001
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
 
-
-
-
-
 # the internal Java class name for this application. 
 # users do not need to modify this.
 pyramid.class=CBMEN
