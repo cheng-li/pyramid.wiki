@@ -21,3 +21,34 @@ Below are a few clusters produced by applying Bernoulli mixture to the youtube d
 ---------------------------------------
 
 ## Producing the clusters
+To run the Bernoulli mixture clusting algorithm, please just type
+
+`./pyramid config/cluster_labels.properties`
+
+where the `cluster_labels.properties` file (can be found in the `config` folder of the package) specifies all the algorithm parameters, as explained below.
+
+### Program Properties
+
+The properties file (a plain text file with each line being a key value pair) specifies all input, output and hyper parameters required by the program. A sample properties file is shown below. The same file can also be found in the `config` folder associated with the code release. You can modify this file to set up the the correct dataset paths on your computer and experiment with different model parameters.
+
+```
+# input label file; each line lists all relevant labels for an instance
+# labels are encoded as 0, 1, 2, ..., L-1, where L is the total number of labels
+input.labels=/Users/chengli/tmp/youtube/labels.csv
+
+# a file that specifies all label names; one name per line; should have L lines
+input.labelNames=/Users/chengli/tmp/youtube/label_names.csv
+
+# directory for program output
+output.dir=/Users/chengli/tmp/youtube/out
+
+# number of Bernoulli mixture clusters
+numClusters=100
+
+# number of EM training iterations
+numIterations=50
+
+# the internal Java class name for this application. 
+# users do not need to modify this.
+pyramid.class=ClusterLabels
+```
