@@ -314,11 +314,11 @@ Roughly tuned hyper parameters are also available for a few datasets. These can 
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. 
 
 ### Usage
-To run the CBM algorithm, please just type
+To run the CBM algorithm with elastic-net logistic regression learners, please just type
 
 `./pyramid config/cbm_en.properties`
 
-where the `cbm_lr.properties` file (can be found in the `config` folder of the package) specifies all the algorithm parameters, as explained below.
+where the `cbm_en.properties` file (can be found in the `config` folder of the package) specifies all the algorithm parameters, as explained below.
 
 ### Program Properties
 ```
