@@ -1,1 +1,3 @@
 # Cluster and Visualize Multi-label Data
+
+Bernoulli mixture model is a classic tool for multidimensional binary variable density estimation. Here we apply Bernoulli mixture to cluster and visualize multi-label data. In multi-label data, each instance has multiple labels or tags. For example, a Youtube video on Minecraft can have the labels `Minecraft`, `Game`, `Video game`, and `PC game`. The set of relevant labels for an instance can be written as a multidimensional binary vector with the total size equal to the number of possible labels and each bit indicating the presence (1) or absence (0) of a particular label. Bernoulli mixture partitions all possible labels into several clusters. Labels in the same cluster tend to co-occur. 
