@@ -54,5 +54,10 @@ pyramid.class=ClusterLabels
 ```
 ## Sample Data
 [Youtube labels](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/labels.csv)
+
 [Youtube label names](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/label_names.csv)
-[All 100 clusters produced by BM](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters.zip)
+
+These two files are taken from the [Youtube 8M dataset](https://research.google.com/youtube8m/explore.html). Some prepossessing is done to clean up the format. The first 1M instances in the training set are used for clustering.
+
+[All 100 clusters produced by Bernoulli Mixtures](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters.zip)
+
