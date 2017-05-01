@@ -82,6 +82,7 @@ predict.piThreshold=0.001
 
 
 ######### tune #########
+
 # Hyper parameter tuning uses the validation set to decide logistic regression regularization variance, 
 # number of CBM components and number of EM training iterations.
 # Users can specify candidate values for variance and components.
@@ -128,9 +129,9 @@ tune.earlyStop.patience=10
 
 
 ######### train #################
-# Whether to use optimal hyper parameter value found by tuning
-# These hyper parameters include: train.iterations, train.variance, and train.numComponents
 
+# Whether to use optimal hyper parameter values found by tuning
+# These hyper parameters include: train.iterations, train.variance, and train.numComponents
 # if true, users do not need to specify these values
 # if false or if no tuning has be performed, users need to provide a value for each of them 
 train.useTunedHyperParameters=false
@@ -169,6 +170,7 @@ train.skipLabelThreshold=0.00001
 train.smoothStrength=0.0001
 
 ######## test ##############
+
 # When generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
@@ -176,7 +178,6 @@ report.labelProbThreshold=0.2
 # the internal Java class name for this application. 
 # users do not need to modify this.
 pyramid.class=CBMLR
-
 ```
 ### Training the model
 First make sure the input and output paths are set correctly on your computer. The training set is mandatory; the validation set is optional; and the test set does not need to be provided at training time. The training algorithm relies on a few hyper parameters (those parameters with the `train` prefix). If you know how to choose the proper hyper parameter values, you can set 
