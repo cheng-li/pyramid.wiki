@@ -658,7 +658,7 @@ report.labelProbThreshold=0.2
 # users do not need to modify this.
 pyramid.class=CBMGB
 ```
-
+Running CBM GB on mediamill with the above hyper parameters will produce an output that looks like [this](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/cbm_gb_mediamill.log).
 
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
