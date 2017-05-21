@@ -75,7 +75,7 @@ We provides two different ways of splitting each dataset:
 
 train-test split: the training set is used for training; the test set is used for testing. Hyper parameter tuning shall be performed within the train set (e.g., through cross-validation). We follow the original split provided by authors whenever possible.
 
-train-valid-test split: the test data is the same as above; the rest of the data if further divided in to 80% training data (for model training) and 20% validation data (for hyper parameter tuning). 
+train-valid-test split: the test data is the same as above; the rest of the data is further divided in to 80% training data (for model training) and 20% validation data (for hyper parameter tuning). 
 
 Datasets in Pyramid format and Arff format have exactly the same splits and are comparable.
 
