@@ -7,7 +7,7 @@ Cheng Li, Bingyu Wang, Virgil Pavlu, and Javed Aslam.
 In Proceedings of the 33rd International Conference on Machine Learning (ICML), 2016.
 
 ### Model Architecture: mixture for label dependencies
-CBM is designed to provide accurate predictions for multi-label classification problems by capturing label dependencies with a mixture model. It reduces multi-label classification to multi-class and binary classifications and uses existing multi-class and binary classifiers as base learners.
+CBM is designed to provide accurate predictions for multi-label classification problems by capturing label dependencies with a mixture model. It is a discriminative extension of the [Bernoulli Mixture Model](https://github.com/cheng-li/pyramid/wiki/Bernoulli-Mixtures). CBM reduces multi-label classification to multi-class and binary classifications and uses existing multi-class and binary classifiers as base learners.
 
 The package includes 3 versions of CBM implementations with different base learners: L2 regularized logistic regressions, Elasticnet (L1+L2) regularized logistic regressions, and [gradient boosted trees](https://github.com/cheng-li/pyramid/wiki/GB-Classifier).
 
