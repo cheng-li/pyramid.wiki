@@ -676,7 +676,8 @@ The CBM algorithm is described in
   title=	{Conditional Bernoulli Mixtures for Multi-label Classification},  
   booktitle=	{Proceedings of the 33rd International Conference on Machine Learning},  
   year=	{2016},  
-  pages={2482--2491}}
+  pages={2482--2491}
+}
 ```
 Optimizing F1 metric by combining CBM and GFM is described in 
 ```
