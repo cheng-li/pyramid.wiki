@@ -669,7 +669,7 @@ The sample multi-label datasets used in the CBM paper together with some other c
 The source code files related to CBM can be found [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/CBMLR.java), [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/CBMEN.java) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/CBMGB.java).
 
 ## References
-To cite CBM algorithm, please use the following bibtex entry
+The CBM algorithm is described in
 ```
 @inproceedings{li2016conditional,  
   author=	{Li, Cheng and Wang, Bingyu and Pavlu, Virgil and Aslam, Javed A.},  
@@ -678,7 +678,17 @@ To cite CBM algorithm, please use the following bibtex entry
   year=	{2016},  
   pages={2482--2491}}
 ```
-The GFM algorithm for F1 maximization is described in
+Optimizing F1 metric by combining CBM and GFM is described in 
+```
+@article{wang2017regularizing,
+  title={Regularizing Model Complexity and Label Structure for Multi-Label Text Classification},
+  author={Wang, Bingyu and Li, Cheng and Pavlu, Virgil and Aslam, Javed},
+  journal={arXiv preprint arXiv:1705.00740},
+  year={2017}
+}
+```
+
+The GFM algorithm for general F1 maximization is described in
 ```
 @article{waegeman2014bayes,
   title={On the bayes-optimality of F-measure maximizers.},    
