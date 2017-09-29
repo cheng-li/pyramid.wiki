@@ -65,4 +65,4 @@ pyramid.class=App6
 Some commonly used multi-label classification datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
 
 ## Source Code
-The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
+The source code files related to pair-wise CRF can be found [here](https://github.com/cheng-li/pyramid/tree/master/core/src/main/java/edu/neu/ccs/pyramid/multilabel_classification/crf) and [here](https://github.com/cheng-li/pyramid/blob/master/core/src/main/java/edu/neu/ccs/pyramid/application/App6.java).
