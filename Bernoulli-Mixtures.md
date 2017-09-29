@@ -4,19 +4,19 @@ Bernoulli mixture model is a classic tool for multidimensional binary variable d
 
 ## Sample clusters
 Below are a few clusters produced by applying Bernoulli mixture to the youtube dataset, which contains a total number of 4716 labels. The font size indicts the relative frequency of each label in the cluster.
-![gadget](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/14_0.020106935533686834.png)
+![gadget](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/14_0.020106935533686834.png)
 
 --------------------------------------- 
 
-![comics](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/35_0.0051869992339740635.png)
+![comics](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/35_0.0051869992339740635.png)
 
 --------------------------------------- 
 
-![game](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/2_0.11009205128333135.png)
+![game](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/2_0.11009205128333135.png)
 
 --------------------------------------- 
  
-![vehicle](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/3_0.059835858454011764.png)
+![vehicle](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/3_0.059835858454011764.png)
 
 ---------------------------------------
 
@@ -53,13 +53,13 @@ numIterations=50
 pyramid.class=ClusterLabels
 ```
 ## Sample Data
-[Youtube labels](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/labels.csv)
+[Youtube labels](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/labels.csv)
 
-[Youtube label names](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters/label_names.csv)
+[Youtube label names](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters/label_names.csv)
 
 These two files are taken from the public [Youtube 8M dataset](https://research.google.com/youtube8m/explore.html). Some prepossessing is done to transform the format. The first 1M instances from the training set are used for clustering.
 
-[All 100 clusters produced by Bernoulli Mixtures](https://dl.dropboxusercontent.com/u/93275826/pyramid/youtube_clusters.zip)
+[All 100 clusters produced by Bernoulli Mixtures](https://s3.amazonaws.com/pyramidia/pyramid/youtube_clusters.zip)
 
 ## Beyond Multi-label Clustering -- Conditional Bernoulli Mixtures for Multi-label Classification
 Bernoulli mixture model performs clustering by building a mixture density estimation p(Y) where Y is a multi-label vector.  The clustering is done purely on the label space without looking at the instance features (e.g. image features). Sometimes one is also interested in classification and wish to build a conditional density estimation p(Y|x) based on the training data, where x is a feature vector. Having such as model, one can then predict the set of relevant labels for a new instance x by picking the Y with the highest probability in p(Y|x). The conditional extension of Bernoulli mixture, named Conditional Bernoulli Mixtures (CBM), can be found [here](https://github.com/cheng-li/pyramid/wiki/CBM).
