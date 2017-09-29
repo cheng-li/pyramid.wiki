@@ -56,15 +56,15 @@ These datasets are taken from the [LibSVM] (http://www.csie.ntu.edu.tw/~cjlin/li
 ## Binary and multi-class classification datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
-| MNIST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mnist.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
-| letter  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/letter.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#letter)  |
-| Spam  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/spam.zip) |[UCI](https://archive.ics.uci.edu/ml/datasets/Spambase)  |
+| MNIST  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mnist.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)  |
+| letter  | [download](https://s3.amazonaws.com/pyramidia/pyramid/letter.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#letter)  |
+| Spam  | [download](https://s3.amazonaws.com/pyramidia/pyramid/spam.zip) |[UCI](https://archive.ics.uci.edu/ml/datasets/Spambase)  |
 
 ## Regression datasets
 | Dataset  | Pyramid format | Data Source |
 | ------------- | ------------- |------------- |
-| Housing  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/housing.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#housing)  |
-| Abalone  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/abalone.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#abalone)  |
+| Housing  | [download](https://s3.amazonaws.com/pyramidia/pyramid/housing.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#housing)  |
+| Abalone  | [download](https://s3.amazonaws.com/pyramidia/pyramid/abalone.zip) |[LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/regression.html#abalone)  |
 
 
 ## Multi-label classification datasets
@@ -81,20 +81,20 @@ Datasets in Pyramid format and Arff format have exactly the same splits and are 
 
 | Dataset  | Pyramid format | Arff format |
 | ------------- | ------------- |------------- |
-| SCENE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/scene.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/scene.zip)  |
-| RCV1  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/rcv1subset_topics_1.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/rcv1subset_topics_1.zip)  |
-| TMC2007  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/tmc2007.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/tmc2007.zip)  |
-| MEDIAMILL | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/mediamill.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/mediamill.zip)  |
-| NUSWIDE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/nuswide.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/nuswide.zip)  |
-| YEAST  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/yeast.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/yeast.zip)  |
-| EMOTIONS  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/emotions.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/emotions.zip)  |
-| MEDICAL  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/medical.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/medical.zip)  |
-| ENRON  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/enron.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/enron.zip)  |
-| BIBTEX  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/bibtex.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/bibtex.zip)  |
-| SLASHDOT  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/slashdot.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/slashdot.zip)  |
-| OHSUMED  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/ohsumed.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/ohsumed.zip)  |
-| WISE  | [download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid/wise.zip) |[download](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff/wise.zip)  |
-| **ALL DATASETS**  | [download all](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_pyramid.zip) |[download all](https://dl.dropboxusercontent.com/u/93275826/pyramid/mlc_data_arff.zip)  |
+| SCENE  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/scene.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/scene.zip)  |
+| RCV1  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/rcv1subset_topics_1.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/rcv1subset_topics_1.zip)  |
+| TMC2007  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/tmc2007.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/tmc2007.zip)  |
+| MEDIAMILL | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/mediamill.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/mediamill.zip)  |
+| NUSWIDE  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/nuswide.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/nuswide.zip)  |
+| YEAST  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/yeast.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/yeast.zip)  |
+| EMOTIONS  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/emotions.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/emotions.zip)  |
+| MEDICAL  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/medical.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/medical.zip)  |
+| ENRON  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/enron.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/enron.zip)  |
+| BIBTEX  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/bibtex.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/bibtex.zip)  |
+| SLASHDOT  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/slashdot.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/slashdot.zip)  |
+| OHSUMED  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/ohsumed.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/ohsumed.zip)  |
+| WISE  | [download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid/wise.zip) |[download](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff/wise.zip)  |
+| **ALL DATASETS**  | [download all](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_pyramid.zip) |[download all](https://s3.amazonaws.com/pyramidia/pyramid/mlc_data_arff.zip)  |
 ### Known issues with some public multi-label datasets
 We find that some publicly available multi-label datasets have serious issues and therefore we do not recommend testing algorithms on them:
 

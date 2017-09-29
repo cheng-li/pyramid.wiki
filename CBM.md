@@ -308,8 +308,8 @@ Roughly tuned hyper parameters are also available for a few datasets. These can 
 
 | SCENE | RCV1| TMC| MEDIAMILL | NUSWIDE |
 | ------------- |------------- |------------- |------------- |------------- |
-| [scene.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.properties) |[rcv1.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.properties) |[tmc.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/tmc.properties) |[mediamill.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/mediamill.properties) |[nuswide.properties](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/nuswide.properties) |
-|[scene.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/scene.log)|[rcv1.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/rcv1.log)|[tmc.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/tmc.log)|[mediamill.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/mediamill.log)|[nuswide.log](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/nuswide.log)|
+| [scene.properties](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/scene.properties) |[rcv1.properties](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/rcv1.properties) |[tmc.properties](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/tmc.properties) |[mediamill.properties](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/mediamill.properties) |[nuswide.properties](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/nuswide.properties) |
+|[scene.log](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/scene.log)|[rcv1.log](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/rcv1.log)|[tmc.log](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/tmc.log)|[mediamill.log](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/mediamill.log)|[nuswide.log](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/nuswide.log)|
 
 ## CBM with elasticnet (L1+L2) regularized logistic regression base learners
 This version uses both L1 penalty and L2 penalty to regularize logistic regression learners. It performs automatic feature selection and produces compact models, which makes it a good fit for high dimensional multi-label text data. Coordinate descent algorithm is used to train logistic regressions. 
@@ -658,7 +658,7 @@ report.labelProbThreshold=0.2
 # users do not need to modify this.
 pyramid.class=CBMGB
 ```
-Running CBM GB on mediamill with the above hyper parameters will produce an output that looks like [this](https://dl.dropboxusercontent.com/u/93275826/pyramid/icml16_hyper_parameters/cbm_gb_mediamill.log).
+Running CBM GB on mediamill with the above hyper parameters will produce an output that looks like [this](https://s3.amazonaws.com/pyramidia/pyramid/icml16_hyper_parameters/cbm_gb_mediamill.log).
 
 ## Sample Datasets
 The sample multi-label datasets used in the CBM paper together with some other commonly used datasets can be downloaded [here](https://github.com/cheng-li/pyramid/wiki/Sample-Data#multi-label-classification-datasets). 
