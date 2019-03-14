@@ -207,7 +207,7 @@ Running the code using the sample properties file and the [RCV1 dataset](https:/
 Start training with given hyper parameters:
 train.numComponents = 50
 train.variance = 1000000.0
-train.iterations = 4
+train.iterations = 6
 The following labels do not actually appear in the training set and therefore cannot be learned:
 49, 80
 Initializing the model
@@ -216,8 +216,11 @@ Training progress: iteration 1
 Training progress: iteration 2
 Training progress: iteration 3
 Training progress: iteration 4
+Training progress: iteration 5
+Training progress: iteration 6
 training done!
-time spent on training = 00:02:23.727
+time spent on training = 00:03:08.938
+
 ============================================================
 ============================================================
 
@@ -225,80 +228,86 @@ Making predictions on test set with 3 different predictors designed for differen
 ============================================================
 Making predictions on test set with the instance set accuracy optimal predictor
 test performance with the instance set accuracy optimal predictor
-instance subset accuracy = 0.508
-instance Jaccard index = 0.6989015392015393
-instance Hamming loss = 0.013831715210355986
-instance F1 = 0.7621211122211122
-instance precision = 0.8757944444444444
-instance recall = 0.7204558441558443
-label Jaccard Index = 0.2954647911256216
-label Hamming loss = 0.013831715210355987
-label F1 = 0.3822376704529904
-label precision = 0.8819752963932935
-label recall = 0.32834792787036293
-label binary accuracy = 0.986168284789644
-micro Jaccard index = 0.6053919305696611
-micro Hamming loss = 0.013831715210355987
-micro F1 = 0.7541982976765585
-micro precision = 0.8679020516214427
-micro recall = 0.6668361639377606
+instance subset accuracy = 0.49866666666666665
+instance Jaccard index = 0.693695719095719
+instance Hamming loss = 0.013896440129449837
+instance F1 = 0.7577262903762904
+instance precision = 0.8781555555555556
+instance recall = 0.7148875901875902
+label Jaccard Index = 0.2854058305082703
+label Hamming loss = 0.013896440129449837
+label F1 = 0.37039108607561394
+label precision = 0.8942756068655454
+label recall = 0.3150660378020579
+label binary accuracy = 0.9861035598705502
+micro Jaccard index = 0.6020389249304912
+micro Hamming loss = 0.013896440129449837
+micro F1 = 0.7515908827953256
+micro precision = 0.8715953307392996
+micro recall = 0.6606325638157226
 
-test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/performance.txt
-predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/predictions.txt
+test performance is saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/performance.txt
+predicted sets and their probabilities are saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_accuracy_optimal/predictions.txt
 ============================================================
 ============================================================
 Making predictions on test set with the instance F1 optimal predictor
 test performance with the instance F1 optimal predictor
-instance subset accuracy = 0.49066666666666664
-instance Jaccard index = 0.7033159812409813
-instance Hamming loss = 0.013851132686084143
-instance F1 = 0.772924703401174
-instance precision = 0.8752136243386244
-instance recall = 0.7420151034151035
-label Jaccard Index = 0.30172198243690485
-label Hamming loss = 0.013851132686084143
-label F1 = 0.38700889193630666
-label precision = 0.8734918849908546
-label recall = 0.33867534145184996
-label binary accuracy = 0.9861488673139159
-micro Jaccard index = 0.6129848991771408
-micro Hamming loss = 0.013851132686084143
-micro F1 = 0.7600627873079943
-micro precision = 0.84684572142411
-micro recall = 0.6894132004474728
+instance subset accuracy = 0.483
+instance Jaccard index = 0.6977624819624819
+instance Hamming loss = 0.013957928802588998
+instance F1 = 0.7682737562002266
+instance precision = 0.876694312169312
+instance recall = 0.7363148388648387
+label Jaccard Index = 0.2929142527853247
+label Hamming loss = 0.013957928802588997
+label F1 = 0.378184127013246
+label precision = 0.8801382908284088
+label recall = 0.3261233296227414
+label binary accuracy = 0.9860420711974109
+micro Jaccard index = 0.6090109690871182
+micro Hamming loss = 0.013957928802588997
+micro F1 = 0.7570003943884163
+micro precision = 0.8486609398686206
+micro recall = 0.6832096003254348
 
-test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/performance.txt
-predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/predictions.txt
+test performance is saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/performance.txt
+predicted sets and their probabilities are saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_f1_optimal/predictions.txt
 ============================================================
 ============================================================
 Making predictions on test set with the instance Hamming loss optimal predictor
 test performance with the instance Hamming loss optimal predictor
-instance subset accuracy = 0.4796666666666667
-instance Jaccard index = 0.6762231962481963
-instance Hamming loss = 0.013702265372168284
-instance F1 = 0.7440266122766123
-instance precision = 0.912088888888889
-instance recall = 0.6916943362193361
-label Jaccard Index = 0.2694270585793947
-label Hamming loss = 0.013702265372168284
-label F1 = 0.3517744069219298
-label precision = 0.9061049043893004
-label recall = 0.2881241094127153
-label binary accuracy = 0.9862977346278318
-micro Jaccard index = 0.5951037582480635
-micro Hamming loss = 0.013702265372168284
-micro F1 = 0.7461630695443646
-micro precision = 0.9088651964363955
-micro recall = 0.632868910810536
+instance subset accuracy = 0.473
+instance Jaccard index = 0.672190392015392
+instance Hamming loss = 0.013744336569579288
+instance F1 = 0.7406699374699374
+instance precision = 0.9160888888888888
+instance recall = 0.6875311087061088
+label Jaccard Index = 0.2643949761412336
+label Hamming loss = 0.013744336569579288
+label F1 = 0.34692530681280287
+label precision = 0.9167522803488144
+label recall = 0.28151669944960267
+label binary accuracy = 0.9862556634304207
+micro Jaccard index = 0.5927311085538933
+micro Hamming loss = 0.013744336569579288
+micro F1 = 0.7442952616051539
+micro precision = 0.9121900826446281
+micro recall = 0.6285975795789688
 
-test performance is saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/performance.txt
-predicted sets and their probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/predictions.txt
+test performance is saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/performance.txt
+predicted sets and their probabilities are saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/instance_hamming_loss_optimal/predictions.txt
 ============================================================
 ============================================================
 computing other predictor-independent metrics
-individual label probabilities are saved to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/label_probabilities.txt
-individual log likelihood of the test ground truth label set is written to /scratch/li.che/out/cbm_lr/rcv1/test_predictions/ground_truth_log_likelihood.txt
-average log likelihood of the test ground truth label sets = -5.544011533867053
+label averaged MAP
+0.5297139332502768
+instance averaged MAP
+0.856168310276265
+global AP truncated at 30
+0.8131470893569791
+individual label probabilities are saved to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/label_probabilities.txt
+individual log likelihood of the test ground truth label set is written to /mnt/home/cheng/out/cbm_lr/rcv1/test_predictions/ground_truth_log_likelihood.txt
+average log likelihood of the test ground truth label sets = -5.574611222079268
 This is computed by ignoring test instances with new labels unobserved during training
 The following labels do not actually appear in the training set and therefore cannot be learned:
 49, 80
