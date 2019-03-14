@@ -35,7 +35,7 @@ The properties file (a plain text file with each line being a key value pair) sp
 ############## input and output ###############
 
 # Full path to input train dataset
-input.trainData=/scratch/li.che/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/train
+input.trainData=/mnt/home/cheng/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/train
 
 # Full path to input validation dataset, if available
 # Used for hyper parameter tuning and early stopping
@@ -44,10 +44,10 @@ input.trainData=/scratch/li.che/mlc_data_pyramid/rcv1subset_topics_1/train_test_
 input.validData=
 
 # Full path to input test dataset
-input.testData=/scratch/li.che/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/test
+input.testData=/mnt/home/cheng/mlc_data_pyramid/rcv1subset_topics_1/train_test_split/test
 
 # Directory for the program output
-output.dir=/scratch/li.che/out/cbm_lr/rcv1
+output.dir=/mnt/home/cheng/out/cbm_lr/rcv1
 
 # Whether to show detailed debugging information
 output.verbose=false
@@ -82,7 +82,6 @@ predict.piThreshold=0.001
 
 
 ######### tune #########
-
 # Hyper parameter tuning uses the validation set to decide logistic regression regularization variance, 
 # number of CBM components and number of EM training iterations.
 # Users can specify candidate values for variance and components.
@@ -129,15 +128,19 @@ tune.earlyStop.patience=10
 
 
 ######### train #################
-
-# Whether to use optimal hyper parameter values found by tuning
+# Whether to use optimal hyper parameter value found by tuning
 # These hyper parameters include: train.iterations, train.variance, and train.numComponents
+
 # if true, users do not need to specify these values
 # if false or if no tuning has be performed, users need to provide a value for each of them 
 train.useTunedHyperParameters=false
 
+# When a separate validation set is provided, users can either set train.useValidData=false to only use it for hyper parameter tuning;
+# or, set train.useValidData=ture to train the final model on training set + validation set after tuning
+train.useValidData=false
+
 # Number of EM training iterations
-train.iterations=4
+train.iterations=6
 
 # Logistic regression Gaussian prior variance (for L2 regularization)
 # The variance can greatly affect the performance and thus requires careful tuning
@@ -153,9 +156,9 @@ train.numComponents=50
 # Users can use default values
 
 # number of LBFGS parameter updates for LR in each M step
-# The default value 10 is good most of the time
+# The default value 15 is good most of the time
 # If the train.iterations found by hyper parameter tuning is 1 or 2, each M step is probably doing too much work and the training overfits too quickly. In this case, we can decrease train.updatesPerIteration
-train.updatesPerIteration=10
+train.updatesPerIteration=15
 
 # In each component, skip instances with small memberships values (gammas)
 # This is designed to speed up training
@@ -170,7 +173,6 @@ train.skipLabelThreshold=0.00001
 train.smoothStrength=0.0001
 
 ######## test ##############
-
 # When generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
