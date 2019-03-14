@@ -531,7 +531,7 @@ where the `cbm_gb.properties` file (can be found in the `config` folder of the p
 ############## input and output ###############
 
 # Full path to input train dataset
-input.trainData=/scratch/li.che/mlc_data_pyramid/mediamill/train_test_split/train
+input.trainData=/mnt/home/cheng/mlc_data_pyramid/mediamill/train_test_split/train
 
 # Full path to input validation dataset, if available
 # Used for hyper parameter tuning and early stopping
@@ -540,10 +540,10 @@ input.trainData=/scratch/li.che/mlc_data_pyramid/mediamill/train_test_split/trai
 input.validData=
 
 # Full path to input test dataset
-input.testData=/scratch/li.che/mlc_data_pyramid/mediamill/train_test_split/test
+input.testData=/mnt/home/cheng/mlc_data_pyramid/mediamill/train_test_split/test
 
 # Directory for the program output
-output.dir=/scratch/li.che/out/cbm_gb/mediamill/
+output.dir=/mnt/home/cheng/out/cbm_gb/mediamill
 
 # Whether to show detailed debugging information
 output.verbose=false
@@ -630,6 +630,10 @@ tune.earlyStop.patience=100
 # if false or if no tuning has be performed, users need to provide a value for each of them 
 train.useTunedHyperParameters=false
 
+# When a separate validation set is provided, users can either set train.useValidData=false to only use it for hyper parameter tuning;
+# or, set train.useValidData=ture to train the final model on training set + validation set after tuning
+train.useValidData=false
+
 # Number of EM training iterations
 train.iterations=120
 
@@ -672,6 +676,10 @@ train.smoothStrength=0.000001
 # When generating prediction reports for individual label probabilities, labels with probabilities below the threshold will not be displayed
 # This only make the reports more readable; it does not affect the actual prediction in any way.
 report.labelProbThreshold=0.2
+
+
+
+
 
 # the internal Java class name for this application. 
 # users do not need to modify this.
