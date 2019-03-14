@@ -708,11 +708,13 @@ The CBM algorithm is described in
 ```
 Optimizing F1 metric by combining CBM and GFM is described in 
 ```
-@article{wang2017regularizing,
-  title={Regularizing Model Complexity and Label Structure for Multi-Label Text Classification},
-  author={Wang, Bingyu and Li, Cheng and Pavlu, Virgil and Aslam, Javed},
-  journal={arXiv preprint arXiv:1705.00740},
-  year={2017}
+@inproceedings{wang2018pipeline,
+  title={A Pipeline for Optimizing F1-Measure in Multi-label Text Classification},
+  author={Wang, Bingyu and Li, Cheng and Pavlu, Virgil and Aslam, Jay},
+  booktitle={2018 17th IEEE International Conference on Machine Learning and Applications (ICMLA)},
+  pages={913--918},
+  year={2018},
+  organization={IEEE}
 }
 ```
 
