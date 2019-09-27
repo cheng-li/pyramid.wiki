@@ -8,7 +8,7 @@ In ECML-PKDD, 2019.
 
 ---------------------------------
 
-The BR-Rerank method proposed in the paper is a two stage algorithm:
+The BR-Rerank method proposed in the paper is a two stage multi-label classification algorithm:
 1. Use BR to estimate the probability of each label independently and generate top-K set prediction candidates with highest scores
 2. Extract features from set candidates and apply a second calibrator model to rescore and rerank set candidates
 
