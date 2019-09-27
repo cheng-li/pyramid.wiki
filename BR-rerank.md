@@ -6,6 +6,8 @@ Cheng Li, Virgil Pavlu, Javed Aslam, Bingyu Wang, and Kechen Qin.
 
 In ECML-PKDD, 2019.
 
+<img src="https://pyramidia.s3.amazonaws.com/pyramid/pictures/br_rerank_prediction.png" width="1000" height="1000">
+
 ### Download code and data
 
 Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases). Datasets and properties files can be downloaded [here](https://pyramidia.s3.amazonaws.com/pyramid/br_rerank_release.zip).  After downloading, please unzip all the files.
