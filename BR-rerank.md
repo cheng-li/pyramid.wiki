@@ -11,11 +11,11 @@ In ECML-PKDD, 2019.
 Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases).
 
 ### Reproduce the results reported in the paper
-To reproduce the calibration result on RCV1 dataset, first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer.
+To reproduce the calibration result on RCV1 dataset (Table 2 in the paper) , first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with the properties file for RCV1 dataset:
 
-In the code_and_data directory, type
+`./pyramid-0.12.5/pyramid calibration_exps/rcv1.properties`
 
-./code/run.sh calibration_exps/rcv1.properties
+(Note that you may need to change the version number if you are using a different version of pyramid.)
 
 It will start training BR and GB calibrator and then report calibration performance.
 
