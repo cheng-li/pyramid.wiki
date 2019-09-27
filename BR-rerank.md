@@ -36,4 +36,5 @@ To increase memory allocation so that the code can run on larger datasets:
 
 Open code/run.sh and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
 
-Thanks for testing our code!
+### Source Code
+The source code associated with BR-Rerank can be found [here](https://github.com/cheng-li/pyramid/blob/master/core/src/main/java/edu/neu/ccs/pyramid/application/BRRerank.java).
