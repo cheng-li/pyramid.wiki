@@ -6,7 +6,7 @@ Cheng Li, Virgil Pavlu, Javed Aslam, Bingyu Wang, and Kechen Qin.
 
 In ECML-PKDD, 2019.
 
-<img src="https://pyramidia.s3.amazonaws.com/pyramid/pictures/br_rerank_prediction.png" width="1000" height="1000">
+![](https://pyramidia.s3.amazonaws.com/pyramid/pictures/br_rerank_prediction.png)
 
 ### Download code and data
 
