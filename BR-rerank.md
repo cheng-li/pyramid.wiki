@@ -6,4 +6,34 @@ Cheng Li, Virgil Pavlu, Javed Aslam, Bingyu Wang, and Kechen Qin.
 
 In ECML-PKDD, 2019.
 
-### **under construction**
+
+Pre-compiled code can be downloaded from [the release page](https://github.com/cheng-li/pyramid/releases).
+
+-------------------------------
+To reproduce the calibration result on RCV1 dataset, first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer.
+
+In the code_and_data directory, type
+
+./code/run.sh calibration_exps/rcv1.properties
+
+It will start training BR and GB calibrator and then report calibration performance.
+
+You can do the same for other datasets as well using their properties files. The hyper parameters in each properties file have been set to be the ones tuned on validation set.
+
+
+---------------------------------
+To reproduce the reranking classification result on RCV1 dataset, first edit the first two lines of the rerank_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer.
+
+In the code_and_data directory, type
+
+./code/run.sh rerank_exps/rcv1.properties
+
+It will start training BR and GB calibrator and then report reranking performance.
+
+You can do the same for other datasets as well.
+
+To increase memory allocation so that the code can run on larger datasets:
+
+Open code/run.sh and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
+
+Thanks for testing our code!
