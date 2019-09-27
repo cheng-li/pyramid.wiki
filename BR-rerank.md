@@ -7,7 +7,7 @@ Cheng Li, Virgil Pavlu, Javed Aslam, Bingyu Wang, and Kechen Qin.
 In ECML-PKDD, 2019.
 
 
-Pre-compiled code can be downloaded from [the release page](https://github.com/cheng-li/pyramid/releases).
+Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases).
 
 -------------------------------
 To reproduce the calibration result on RCV1 dataset, first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer.
