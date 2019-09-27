@@ -8,7 +8,7 @@ In ECML-PKDD, 2019.
 
 ### Download code and data
 
-Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases).
+Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases). After downloading, please unzip all the files.
 
 ### Reproduce the results reported in the paper
 To reproduce the calibration result on RCV1 dataset (Table 2 in the paper) , first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with the properties file for RCV1 dataset:
