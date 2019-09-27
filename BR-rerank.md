@@ -34,7 +34,7 @@ You can do the same for other datasets as well.
 ---------------------------------
 To increase memory allocation so that the code can run on larger datasets:
 
-Open pyramid-0.12.5/pyramid and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
+Open pyramid-0.12.5/pyramid with a text editor and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
 
 ### Source Code
 The source code associated with BR-Rerank can be found [here](https://github.com/cheng-li/pyramid/blob/master/core/src/main/java/edu/neu/ccs/pyramid/application/BRRerank.java). Note that BR is implemented as a CBM with 1 component.
