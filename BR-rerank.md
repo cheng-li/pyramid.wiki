@@ -11,7 +11,7 @@ In ECML-PKDD, 2019.
 Pre-compiled code can be downloaded from the [pyramid package release page](https://github.com/cheng-li/pyramid/releases). After downloading, please unzip all the files.
 
 ### Reproduce the results reported in the paper
-To reproduce the calibration result on RCV1 dataset (reported in Table 2 in the paper), first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with the properties file for RCV1 dataset:
+To reproduce the calibration result on RCV1 dataset (reported in Table 2 in the paper), first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with this properties file:
 
 `./pyramid-0.12.5/pyramid calibration_exps/rcv1.properties`
 
@@ -23,7 +23,7 @@ You can do the same for other datasets as well using their properties files. The
 
 
 ---------------------------------
-To reproduce the reranking classification result on RCV1 dataset (reported in Table 4 in the paper), first edit the first two lines of the rerank_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with the properties file for RCV1 dataset:
+To reproduce the reranking classification result on RCV1 dataset (reported in Table 4 in the paper), first edit the first two lines of the rerank_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with this properties file:
 
 `./pyramid-0.12.5/pyramid rerank_exps/rcv1.properties`
 
