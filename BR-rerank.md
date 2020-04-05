@@ -29,7 +29,7 @@ Pre-compiled code can be downloaded from the [pyramid package release page](http
 ### Reproduce the results reported in the paper
 To reproduce the calibration result on RCV1 dataset (reported in Table 2 in the paper), first edit the first two lines of the calibration_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with this properties file:
 
-`./pyramid-0.12.5/pyramid calibration_exps/rcv1.properties`
+`./pyramid-0.12.9/pyramid calibration_exps/rcv1.properties`
 
 (Note that you may need to change the version number if you are using a different version of pyramid.)
 
@@ -50,7 +50,7 @@ You can do the same for other datasets as well.
 ---------------------------------
 To increase memory allocation so that the code can run on larger datasets:
 
-Open pyramid-0.12.5/pyramid with a text editor and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
+Open pyramid-0.12.9/pyramid with a text editor and change -Xmx10g to -Xmx100g if you want to allocate 100g memory, for instance.
 
 ### Source Code
 The source code associated with BR-Rerank can be found [here](https://github.com/cheng-li/pyramid/blob/master/core/src/main/java/edu/neu/ccs/pyramid/application/BRRerank.java). Note that BR is implemented as a CBM with 1 component.
