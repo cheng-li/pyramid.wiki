@@ -41,7 +41,7 @@ You can do the same for other datasets as well using their properties files. The
 ---------------------------------
 To reproduce the reranking classification result on RCV1 dataset (reported in Table 4 in the paper), first edit the first two lines of the rerank_exps/rcv1.properties file. Set the dataPath and outputDir to the proper (absolute) paths on your local computer. Then run pyramid with this properties file:
 
-`./pyramid-0.12.5/pyramid rerank_exps/rcv1.properties`
+`./pyramid-0.12.9/pyramid rerank_exps/rcv1.properties`
 
 It will start training BR and GB calibrator and then report reranking performance.
 
