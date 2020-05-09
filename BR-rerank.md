@@ -1,6 +1,6 @@
 This page provides the code and data associated with the paper
 
-Learning to Calibrate and Rerank Multi-label Predictions.
+[Learning to Calibrate and Rerank Multi-label Predictions](http://www.chengli.io/publications/li2019learning.html).
 
 Cheng Li, Virgil Pavlu, Javed Aslam, Bingyu Wang, and Kechen Qin.
 
