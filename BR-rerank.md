@@ -54,3 +54,6 @@ Open pyramid-0.12.9/pyramid with a text editor and change -Xmx10g to -Xmx100g if
 
 ### Source Code
 The source code associated with BR-Rerank can be found [here](https://github.com/cheng-li/pyramid/blob/master/core/src/main/java/edu/neu/ccs/pyramid/application/BRRerank.java). Note that BR is implemented as a CBM with 1 component.
+
+### Questions
+Feel free to contact me (chengli.email@gmail.com) if you have any questions about the paper or the code.
